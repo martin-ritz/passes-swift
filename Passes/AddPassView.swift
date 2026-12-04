@@ -1,0 +1,277 @@
+//
+//  AddPassView.swift
+//  Passes
+//
+//  Created by Martin Ritz on 27.11.2026.
+//
+
+import SwiftUI
+import SwiftData
+import PhotosUI
+
+struct AddPassView: View {
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.modelContext) private var modelContext
+    @State private var notes = ""
+    
+    @State private var storeName = ""
+    @State private var cardNumber = ""
+    
+    @State private var numberUnlocked = false
+    private var isNumberLocked: Bool {
+        card != nil && !numberUnlocked
+    }
+    
+    var card: Pass? = nil
+    var startNumber: String = ""
+    var startType: String = "code128"
+    
+    @State private var colorHex = "#E8BD7D"
+    
+    @State private var iconName = ""
+    @State private var showingIconPicker = false
+    
+    @State private var photos: [PhotoItem] = []
+    @State private var pickerItems: [PhotosPickerItem] = []
+    
+    @State private var codeType = "code128"
+    
+    private func savePhotos(to card: Pass) {
+        let keptPhotos = photos.compactMap { $0.savedPhoto }
+
+        for photo in card.sortedPhotos where !keptPhotos.contains(where: { $0.id == photo.id }) {
+            modelContext.delete(photo)
+        }
+
+        for item in photos where item.savedPhoto == nil {
+            let newPhoto = PassPhoto(imageData: item.data)
+            modelContext.insert(newPhoto)
+            newPhoto.card = card
+        }
+    }
+    
+    var body: some View {
+        NavigationStack {
+            VStack(spacing: 0) {
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 16) {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Name")
+                                .font(.appLabel)
+                            TextField("Caramelo", text: $storeName)
+                                .padding(.horizontal, 16)
+                                .frame(height: 52)
+                                .overlay(
+                                    RoundedRectangle(cornerRadius: 10)
+                                        .stroke(Color(hex: "#8A8A91"), lineWidth: 1)
+                                )
+                        }
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Pass number")
+                                .font(.appLabel)
+                            HStack {
+                                TextField("14062023", text: $cardNumber)
+                                    .keyboardType(.numberPad)
+                                    .disabled(isNumberLocked)
+                                    .foregroundStyle(isNumberLocked ? .secondary : .primary)
+                                if card != nil {
+                                    Button(numberUnlocked ? "Lock number" : "Unlock number",
+                                           systemImage: numberUnlocked ? "lock.open.fill" : "lock.fill") {
+                                        numberUnlocked.toggle()
+                                    }
+                                    .labelStyle(.iconOnly)
+                                    .foregroundStyle(.secondary)
+                                    .frame(width: 44, height: 44)
+                                }
+                            }
+                            .padding(.leading, 16)
+                            .padding(.trailing, 4)
+                            .frame(height: 52)
+                            .overlay(
+                                RoundedRectangle(cornerRadius: 10)
+                                    .stroke(Color(hex: "#8A8A91"), lineWidth: 1)
+                            )
+
+                            if isNumberLocked {
+                                Text("Locked to prevent accidental changes. Tap the lock to edit.")
+                                    .font(.appCaption)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Color")
+                                .font(.appSubheadlineBold)
+                            HStack {
+                                Text(colorHex)
+                                    .fontDesign(.monospaced)
+                                Spacer()
+                                ColorPicker("Colour",
+                                            selection: Binding(
+                                                get: { Color(hex: colorHex) },
+                                                set: { colorHex = $0.toHex() }
+                                            ),
+                                            supportsOpacity: false)
+                                    .labelsHidden()
+                            }
+                            .padding(.horizontal, 16)
+                            .frame(height: 52)
+                            .overlay(
+                                RoundedRectangle(cornerRadius: 10)
+                                    .stroke(Color(hex: "#8A8A91"), lineWidth: 1)
+                            )
+                        }
+                        
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Icon")
+                                .font(.appSubheadlineBold)
+
+                            Button {
+                                showingIconPicker = true
+                            } label: {
+                                HStack(spacing: 12) {
+                                    if iconName.isEmpty {
+                                        Circle()
+                                            .fill(Color(hex: colorHex))
+                                            .frame(width: 10, height: 10)
+                                            .frame(width: 30, height: 30)
+                                    } else {
+                                        Image(systemName: iconName)
+                                            .foregroundStyle(Color(hex: colorHex))
+                                            .frame(width: 30, height: 30)
+                                            .background(Color(hex: colorHex).opacity(0.16), in: RoundedRectangle(cornerRadius: 8))
+                                    }
+                                    Text(iconName.isEmpty ? "No icon" : "Change icon")
+                                        .foregroundStyle(.primary)
+                                    Spacer()
+                                    Image(systemName: "chevron.right")
+                                        .foregroundStyle(.secondary)
+                                }
+                                .padding(.horizontal, 16)
+                                .frame(height: 52)
+                                .overlay(RoundedRectangle(cornerRadius: 10).stroke(Color(hex: "#8A8A91"), lineWidth: 1))
+                                .contentShape(Rectangle())
+                            }
+                            .buttonStyle(.plain)
+                        }
+                        
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Photos")
+                                .font(.appSubheadlineBold)
+
+                            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 3), spacing: 8) {
+                                ForEach(photos) { item in
+                                    PhotoThumbnail(imageData: item.data)
+                                        .overlay(alignment: .topTrailing) {
+                                            Button("Remove photo", systemImage: "minus.circle.fill") {
+                                                photos.removeAll { $0.id == item.id }
+                                            }
+                                            .labelStyle(.iconOnly)
+                                            .font(.title3)
+                                            .foregroundStyle(.white, .red)
+                                            .frame(width: 44, height: 44)
+                                        }
+                                }
+
+                                PhotosPicker(selection: $pickerItems, matching: .images) {
+                                    Color.secondary.opacity(0.08)
+                                        .aspectRatio(1, contentMode: .fit)
+                                        .overlay {
+                                            Image(systemName: "plus")
+                                                .font(.title2)
+                                                .tint(.secondary)
+                                        }
+                                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                                }
+                            }
+                        }
+                        .onChange(of: pickerItems) { _, newItems in
+                            Task {
+                                for item in newItems {
+                                    if let data = try? await item.loadTransferable(type: Data.self) {
+                                        photos.append(PhotoItem(data: data.shrunkForPhoto()))
+                                    }
+                                }
+                                pickerItems = []
+                            }
+                        }
+                        
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Notes")
+                                .font(.appLabel)
+                            TextField("Be mindful about storing sensitive data", text: $notes, axis: .vertical)
+                                .lineLimit(3...6)
+                                .padding(.horizontal, 16)
+                                .padding(.vertical, 14)
+                                .frame(minHeight: 52, alignment: .topLeading)
+                                .overlay(
+                                    RoundedRectangle(cornerRadius: 10)
+                                        .stroke(Color(hex: "#8A8A91"), lineWidth: 1)
+                                )
+                        }
+                    }
+                    .padding(24)
+                }
+                Button {
+                    if let card {
+                        card.storeName = storeName
+                        card.cardNumber = cardNumber
+                        card.colorHex = colorHex
+                        card.notes = notes
+                        card.iconName = iconName
+                        savePhotos(to: card)
+                    } else {
+                        let newCard = Pass(storeName: storeName, cardNumber: cardNumber,
+                                                  colorHex: colorHex, notes: notes)
+                        newCard.iconName = iconName
+                        newCard.codeType = codeType
+                        modelContext.insert(newCard)
+                        savePhotos(to: newCard)
+                    }
+                    dismiss()
+                } label: {
+                    Text(card == nil ? "Save pass" : "Save changes")
+                        .font(.appHeadline)
+                        .foregroundStyle(.white)
+                        .frame(maxWidth: .infinity, minHeight: 56)
+                        .background(Color.appBlue, in: RoundedRectangle(cornerRadius: 10))
+                }
+                .disabled(storeName.isEmpty || cardNumber.isEmpty)
+                .opacity(storeName.isEmpty || cardNumber.isEmpty ? 0.4 : 1)
+                .padding(24)
+            }
+            .navigationTitle(card == nil ? "New pass" : "Edit pass")
+            .sheet(isPresented: $showingIconPicker) {
+                IconPickerView(iconName: $iconName, color: Color(hex: colorHex))
+            }
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button(role: .close) {
+                        dismiss()
+                    }
+                    .tint(.secondary)
+                }
+            }
+            .onAppear {
+                if let card {
+                    storeName = card.storeName
+                    cardNumber = card.cardNumber
+                    colorHex = card.colorHex
+                    notes = card.notes
+                    iconName = card.iconName
+                    codeType = card.codeType
+                    photos = card.sortedPhotos.map { PhotoItem(data: $0.imageData, savedPhoto: $0) }
+                } else {
+                    cardNumber = startNumber
+                    codeType = startType
+                }
+            }
+        }
+        .font(.appBody)
+        .interactiveDismissDisabled()
+    }
+}
+
+#Preview {
+    AddPassView()
+        .modelContainer(for: Pass.self, inMemory: true)
+}
