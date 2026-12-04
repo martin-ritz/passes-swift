@@ -242,9 +242,17 @@ struct SettingsView: View {
                     .foregroundStyle(.primary)
                     .settingsTile(.appGrey)
 
-                    soonRow(symbol: "chevron.left.forwardslash.chevron.right", color: .appGrey,
-                            title: "Source code",
-                            subtitle: "Read every line on GitHub. No hidden code, no trackers.")
+                    Link(destination: URL(string: "https://github.com/martin-ritz/passes-swift")!) {
+                        HStack(spacing: 12) {
+                            SettingsIcon(symbol: "chevron.left.forwardslash.chevron.right", color: .appGrey)
+                            rowText("Source code", "Read every line on GitHub. No hidden code, no trackers.")
+                            Spacer()
+                            Image(systemName: "arrow.up.right")
+                                .foregroundStyle(.tertiary)
+                        }
+                    }
+                    .foregroundStyle(.primary)
+                    .settingsTile(.appGrey)
 
                     Link(destination: URL(string: "https://madebysur.com/privacy")!) {
                         HStack(spacing: 12) {
@@ -258,9 +266,17 @@ struct SettingsView: View {
                     .foregroundStyle(.primary)
                     .settingsTile(Color(hex: "#0B6E4F"))
 
-                    soonRow(symbol: "heart", color: .appRed,
-                            title: "Rate Passes",
-                            subtitle: "A review helps others find the app.")
+                    Link(destination: URL(string: "https://apps.apple.com/app/id6843033337?action=write-review")!) {
+                        HStack(spacing: 12) {
+                            SettingsIcon(symbol: "heart", color: .appRed)
+                            rowText("Rate Passes", "A review helps others find the app.")
+                            Spacer()
+                            Image(systemName: "arrow.up.right")
+                                .foregroundStyle(.tertiary)
+                        }
+                    }
+                    .foregroundStyle(.primary)
+                    .settingsTile(.appRed)
 
                     Text("Passes \(appVersion) · Made by SUR")
                         .font(.appFootnote)
