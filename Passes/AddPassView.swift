@@ -72,7 +72,7 @@ struct AddPassView: View {
     var startNumber: String = ""
     var startType: String = "code128"
     
-    @State private var colorHex = "#E8BD7D"
+    @State private var colorHex = "#E0A04A"
     
     @State private var iconName = ""
     @State private var showingIconPicker = false
@@ -279,7 +279,7 @@ struct AddPassView: View {
                         VStack(alignment: .leading, spacing: 8) {
                             Text("Notes")
                                 .font(.appLabel)
-                            TextField("Be mindful about storing sensitive data", text: $notes, axis: .vertical)
+                            TextField("Be mindful about storing sensitive data.", text: $notes, axis: .vertical)
                                 .lineLimit(3...6)
                                 .padding(.horizontal, 16)
                                 .padding(.vertical, 14)
@@ -299,6 +299,7 @@ struct AddPassView: View {
                         card.colorHex = colorHex
                         card.notes = notes
                         card.iconName = iconName
+                        card.codeType = codeType
                         savePhotos(to: card)
                     } else {
                         let newCard = Pass(storeName: storeName, cardNumber: cardNumber,
