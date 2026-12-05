@@ -26,7 +26,7 @@ struct PassDetailView: View {
                         .fontDesign(.monospaced)
                         .tracking(2)
                         .fixedSize(horizontal: true, vertical: false)
-                    EmptyView()
+                    Color.clear.frame(height: 0)
                 }
             }
             .environment(\.colorScheme, .light)

@@ -71,7 +71,9 @@ struct AddPassView: View {
                                 .font(.appLabel)
                             HStack {
                                 TextField("14062023", text: $cardNumber)
-                                    .keyboardType(.numberPad)
+                                    .keyboardType(.asciiCapable)
+                                    .textInputAutocapitalization(.characters)
+                                    .autocorrectionDisabled()
                                     .disabled(isNumberLocked)
                                     .foregroundStyle(isNumberLocked ? .secondary : .primary)
                                 if card != nil {
