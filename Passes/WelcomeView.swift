@@ -128,9 +128,9 @@ struct WelcomeView: View {
                 HStack(alignment: .top, spacing: 12) {
                     Image(systemName: "star")
                         .font(.system(size: 20))
-                        .foregroundStyle(Color.brown)
+                        .foregroundStyle(Color(hex: "#fba904"))
                         .frame(width: 36, height: 36)
-                        .background(Color.brown.opacity(0.16), in: RoundedRectangle(cornerRadius: 10))
+                        .background(Color(hex: "#fba904").opacity(0.16), in: RoundedRectangle(cornerRadius: 10))
 
                     VStack(alignment: .leading, spacing: 4) {
                         Text("Favorites first")

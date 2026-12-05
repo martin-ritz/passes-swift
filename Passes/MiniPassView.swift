@@ -13,9 +13,9 @@ struct MiniPassView: View {
             HStack(spacing: 10) {
                 Image(systemName: "pawprint")
                     .font(.system(size: 16))
-                    .foregroundStyle(Color(hex: "#E8BD7D"))
+                    .foregroundStyle(Color(hex: "#E0A04A"))
                     .frame(width: 30, height: 30)
-                    .background(Color(hex: "#E8BD7D").opacity(0.16), in: RoundedRectangle(cornerRadius: 8))
+                    .background(Color(hex: "#E0A04A").opacity(0.16), in: RoundedRectangle(cornerRadius: 8))
                 Text("Caramelo")
                     .font(.appHeadline)
                 Spacer()
@@ -30,7 +30,7 @@ struct MiniPassView: View {
                     .tracking(1.5)
             }
             .padding(12)
-            .background(Color(hex: "#E8BD7D").opacity(0.16), in: RoundedRectangle(cornerRadius: 10))
+            .background(Color(hex: "#E0A04A").opacity(0.16), in: RoundedRectangle(cornerRadius: 10))
         }
         .foregroundStyle(.black)
         .padding(14)

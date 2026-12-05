@@ -77,7 +77,7 @@ struct PassInfoView: View {
                                     .tracking(1.7)
                                     .foregroundStyle(.black)
                                     .fixedSize(horizontal: true, vertical: false)
-                                EmptyView()
+                                Color.clear.frame(height: 0)
                             }
                         }
                         .frame(maxWidth: .infinity)
