@@ -39,11 +39,11 @@ struct SettingsView: View {
                     sectionTitle("Home")
                     Toggle(isOn: $showMostUsed) {
                         HStack(spacing: 12) {
-                            SettingsIcon(symbol: "star", color: Color(hex: "#B45309"))
+                            SettingsIcon(symbol: "star", color: Color(hex: "#fba904"))
                             rowText("Show Most Used", "The pass you open most in the last 7 days.")
                         }
                     }
-                    .settingsTile(Color(hex: "#B45309"))
+                    .settingsTile(Color(hex: "#fba904"))
                     
                     HStack(spacing: 12) {
                         SettingsIcon(symbol: "arrow.up.arrow.down", color: .appGrey)
@@ -63,11 +63,11 @@ struct SettingsView: View {
                     sectionTitle("Scanning")
                     Toggle(isOn: $fullBrightness) {
                         HStack(spacing: 12) {
-                            SettingsIcon(symbol: "sun.max", color: Color(hex: "#C2410C"))
+                            SettingsIcon(symbol: "sun.max", color: Color(hex: "#ff7900"))
                             rowText("Full brightness while scanning", "Scanners read codes faster on a bright screen.")
                         }
                     }
-                    .settingsTile(Color(hex: "#C2410C"))
+                    .settingsTile(Color(hex: "#ff7900"))
                     
                     sectionTitle("Appearance")
                     Picker("Appearance", selection: $appearance) {
@@ -230,21 +230,9 @@ struct SettingsView: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .background(colorScheme == .dark ? Lab.card : Color.appBlue.opacity(0.10), in: RoundedRectangle(cornerRadius: 18))
 
-                    Link(destination: URL(string: "mailto:support@madebysur.com")!) {
-                        HStack(spacing: 12) {
-                            SettingsIcon(symbol: "envelope", color: .appGrey)
-                            rowText("Support", "support@madebysur.com")
-                            Spacer()
-                            Image(systemName: "chevron.right")
-                                .foregroundStyle(.tertiary)
-                        }
-                    }
-                    .foregroundStyle(.primary)
-                    .settingsTile(.appGrey)
-
                     Link(destination: URL(string: "https://github.com/martin-ritz/passes-swift")!) {
                         HStack(spacing: 12) {
-                            SettingsIcon(symbol: "chevron.left.forwardslash.chevron.right", color: .appGrey)
+                            SettingsIcon(symbol: "chevron.left.forwardslash.chevron.right", color: Color(hex: "#8806f9"))
                             rowText("Source code", "Read every line on GitHub. No hidden code, no trackers.")
                             Spacer()
                             Image(systemName: "arrow.up.right")
@@ -252,8 +240,20 @@ struct SettingsView: View {
                         }
                     }
                     .foregroundStyle(.primary)
-                    .settingsTile(.appGrey)
-
+                    .settingsTile(Color(hex: "#8806f9"))
+                    
+                    Link(destination: URL(string: "mailto:support@madebysur.com")!) {
+                        HStack(spacing: 12) {
+                            SettingsIcon(symbol: "envelope", color: Color(hex: "#1997e6"))
+                            rowText("Support", "support@madebysur.com")
+                            Spacer()
+                            Image(systemName: "chevron.right")
+                                .foregroundStyle(.tertiary)
+                        }
+                    }
+                    .foregroundStyle(.primary)
+                    .settingsTile(Color(hex: "#1997e6"))
+                    
                     Link(destination: URL(string: "https://madebysur.com/privacy")!) {
                         HStack(spacing: 12) {
                             SettingsIcon(symbol: "checkmark.shield", color: Color(hex: "#0B6E4F"))
@@ -311,6 +311,7 @@ struct SettingsView: View {
                 .font(.appFootnote)
                 .foregroundStyle(.secondary)
         }
+        .multilineTextAlignment(.leading)
     }
 
     private func soonRow(symbol: String, color: Color, title: String, subtitle: String) -> some View {
