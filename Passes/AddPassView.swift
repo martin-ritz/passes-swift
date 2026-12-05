@@ -8,6 +8,52 @@
 import SwiftUI
 import SwiftData
 import PhotosUI
+import SwiftUI
+
+/// Places views next to each other and wraps to a new line when one doesn't fit,
+/// like flex-wrap: wrap in CSS.
+struct FlowLayout: Layout {
+    var spacing: CGFloat = 8
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let maxWidth = proposal.width ?? .infinity
+        var x: CGFloat = 0
+        var y: CGFloat = 0
+        var rowHeight: CGFloat = 0
+        var widest: CGFloat = 0
+
+        for subview in subviews {
+            let size = subview.sizeThatFits(.unspecified)
+            if x > 0 && x + size.width > maxWidth {   // doesn't fit: new line
+                x = 0
+                y += rowHeight + spacing
+                rowHeight = 0
+            }
+            x += size.width + spacing
+            rowHeight = max(rowHeight, size.height)
+            widest = max(widest, x - spacing)
+        }
+        return CGSize(width: widest, height: y + rowHeight)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        var x = bounds.minX
+        var y = bounds.minY
+        var rowHeight: CGFloat = 0
+
+        for subview in subviews {
+            let size = subview.sizeThatFits(.unspecified)
+            if x > bounds.minX && x + size.width > bounds.maxX {   // doesn't fit: new line
+                x = bounds.minX
+                y += rowHeight + spacing
+                rowHeight = 0
+            }
+            subview.place(at: CGPoint(x: x, y: y), proposal: ProposedViewSize(size))
+            x += size.width + spacing
+            rowHeight = max(rowHeight, size.height)
+        }
+    }
+}
 
 struct AddPassView: View {
     @Environment(\.dismiss) private var dismiss
@@ -49,6 +95,20 @@ struct AddPassView: View {
             newPhoto.card = card
         }
     }
+    
+    struct CodeOption: Identifiable {
+        let id: String
+        let label: String
+        let symbol: String
+    }
+    
+    private let codeOptions = [
+        CodeOption(id: "code128", label: "Code 128", symbol: "barcode"),
+        CodeOption(id: "ean12", label: "EAN-13", symbol: "barcode"),
+        CodeOption(id: "pdf417", label: "PDF417", symbol: "rectangle.split.3x1"),
+        CodeOption(id: "qr", label: "QR", symbol: "qrcode"),
+        CodeOption(id: "aztec", label: "Aztec", symbol: "square.grid.3x3")
+    ]
     
     var body: some View {
         NavigationStack {
@@ -100,6 +160,25 @@ struct AddPassView: View {
                                     .foregroundStyle(.secondary)
                             }
                         }
+                        
+                        FlowLayout(spacing: 8) {
+                            ForEach(codeOptions) {option in
+                                Button {
+                                    codeType = option.id
+                                } label: {
+                                    Label(option.label, systemImage: option.symbol)
+                                        .font(.appLabel)
+                                        .padding(.horizontal, 12)
+                                        .padding(.vertical, 8)
+                                        .background(codeType == option.id ? Color.appBlue : Color.appGrey.opacity(0.12),
+                                                    in: Capsule())
+                                        .foregroundStyle(codeType == option.id ? .white : .primary)
+                                }
+                                .buttonStyle(.plain)
+                            }
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        
                         VStack(alignment: .leading, spacing: 8) {
                             Text("Color")
                                 .font(.appSubheadlineBold)
