@@ -96,19 +96,7 @@ struct AddPassView: View {
         }
     }
     
-    struct CodeOption: Identifiable {
-        let id: String
-        let label: String
-        let symbol: String
-    }
-    
-    private let codeOptions = [
-        CodeOption(id: "code128", label: "Code 128", symbol: "barcode"),
-        CodeOption(id: "ean12", label: "EAN-13", symbol: "barcode"),
-        CodeOption(id: "pdf417", label: "PDF417", symbol: "rectangle.split.3x1"),
-        CodeOption(id: "qr", label: "QR", symbol: "qrcode"),
-        CodeOption(id: "aztec", label: "Aztec", symbol: "square.grid.3x3")
-    ]
+    @State private var showCodeTypes = false
     
     var body: some View {
         NavigationStack {
@@ -161,23 +149,41 @@ struct AddPassView: View {
                             }
                         }
                         
-                        FlowLayout(spacing: 8) {
-                            ForEach(codeOptions) {option in
-                                Button {
-                                    codeType = option.id
-                                } label: {
-                                    Label(option.label, systemImage: option.symbol)
-                                        .font(.appLabel)
-                                        .padding(.horizontal, 12)
-                                        .padding(.vertical, 8)
-                                        .background(codeType == option.id ? Color.appBlue : Color.appGrey.opacity(0.12),
-                                                    in: Capsule())
-                                        .foregroundStyle(codeType == option.id ? .white : .primary)
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Code type")
+                                .font(.appSubheadlineBold)
+
+                            Button {
+                                showCodeTypes = true
+                            } label: {
+                                HStack {
+                                    Text(CodeOption.label(for: codeType) ?? "Choose")
+                                        .foregroundStyle(CodeOption.label(for: codeType) == nil ? .secondary : .primary)
+                                    Spacer()
+                                    Image(systemName: "chevron.right")
+                                        .foregroundStyle(.secondary)
                                 }
-                                .buttonStyle(.plain)
+                                .padding(.horizontal, 16)
+                                .frame(height: 52)
+                                .contentShape(Rectangle())
+                                .overlay(
+                                    RoundedRectangle(cornerRadius: 10)
+                                        .stroke(Color(hex: "#8A8A91"), lineWidth: 1)
+                                )
                             }
+                            .buttonStyle(.plain)
+                            .sheet(isPresented: $showCodeTypes) {
+                                CodeTypeList(selection: $codeType)
+                                    .presentationDetents([.medium, .large])
+                            }
+                            
+                            if codeType.isEmpty {                       // ← new
+                                    Text("Choose a code type")
+                                        .font(.appCaption)
+                                        .foregroundStyle(.red)
+                                }
+                            
                         }
-                        .frame(maxWidth: .infinity, alignment: .leading)
                         
                         VStack(alignment: .leading, spacing: 8) {
                             Text("Color")
@@ -317,13 +323,14 @@ struct AddPassView: View {
                         .frame(maxWidth: .infinity, minHeight: 56)
                         .background(Color.appBlue, in: RoundedRectangle(cornerRadius: 10))
                 }
-                .disabled(storeName.isEmpty || cardNumber.isEmpty)
+                .disabled(storeName.isEmpty || cardNumber.isEmpty || codeType.isEmpty)
                 .opacity(storeName.isEmpty || cardNumber.isEmpty ? 0.4 : 1)
                 .padding(24)
             }
             .navigationTitle(card == nil ? "New pass" : "Edit pass")
             .sheet(isPresented: $showingIconPicker) {
                 IconPickerView(iconName: $iconName, color: Color(hex: colorHex))
+                
             }
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
