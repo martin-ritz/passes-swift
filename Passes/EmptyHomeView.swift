@@ -68,11 +68,11 @@ struct EmptyHomeView: View {
                 .padding(.leading, 4)
 
             ideaRow(symbol: "cart", color: Color(hex: "#60a35c"),
-                    title: "Supermarket card", subtitle: "The one you use every week")
+                    title: String(localized: "Supermarket card"), subtitle: String(localized: "The one you use every week"))
             ideaRow(symbol: "cup.and.heat.waves", color: Color(hex: "#b2764d"),
-                    title: "Coffee shop rewards", subtitle: "Never forget it at home again")
+                    title: String(localized: "Coffee shop rewards"), subtitle: String(localized: "Never forget it at home again"))
             ideaRow(symbol: "figure.strengthtraining.traditional", color: Color(hex: "#2f7dd0"),
-                    title: "Gym membership", subtitle: "Check in without digging through your bag")
+                    title: String(localized: "Gym membership"), subtitle: String(localized: "Check in without digging through your bag"))
         }
     }
 

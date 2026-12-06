@@ -209,14 +209,14 @@ struct PassInfoView: View {
                         .font(.appSubheadlineBold)
                         .foregroundStyle(.secondary)
 
-                    detailRow(symbol: "calendar", title: "Added",
+                    detailRow(symbol: "calendar", title: String(localized: "Added"),
                               value: card.createdAt.formatted(date: .long, time: .omitted))
-                    detailRow(symbol: "eye", title: "Opened",
-                              value: "\(opensThisWeek)× this week")
-                    detailRow(symbol: "pin.fill", title: "Pinned",
-                              value: card.isPinned ? "Yes" : "No")
+                    detailRow(symbol: "eye", title: String(localized: "Opened"),
+                              value: String(localized: "\(opensThisWeek)× this week"))
+                    detailRow(symbol: "pin.fill", title: String(localized: "Pinned"),
+                              value: card.isPinned ? String(localized: "Yes") : String(localized: "No"))
                     detailRow(symbol: BarcodeView.isSquare(card.codeType) ? "qrcode" : "barcode",
-                              title: "Code type",
+                              title: String(localized: "Code type"),
                               value: BarcodeView.displayName(card.codeType))
                 }
 
