@@ -15,7 +15,7 @@ struct CodeScanner: UIViewControllerRepresentable {
     // 1. Create the scanner
     func makeUIViewController(context: Context) -> DataScannerViewController {
         let scanner = DataScannerViewController(
-            recognizedDataTypes: [.barcode(symbologies: [.aztec, .code128, .ean13, .pdf417, .qr])],
+            recognizedDataTypes: [.barcode(symbologies: [.aztec, .codabar, .code39, .code128, .ean8, .ean13, .pdf417, .qr])],
             qualityLevel: .balanced,
             recognizesMultipleItems: false,
             isHighFrameRateTrackingEnabled: false,
@@ -65,7 +65,10 @@ struct CodeScanner: UIViewControllerRepresentable {
         static func shortName(for symbology: VNBarcodeSymbology) -> String {
             switch symbology {
             case .aztec: "aztec"
+            case .codabar: "codabar"
+            case .code39: "code39"
             case .code128: "code128"
+            case .ean8: "ean8"
             case .ean13: "ean13"
             case .pdf417: "pdf417"
             case .qr: "qr"
