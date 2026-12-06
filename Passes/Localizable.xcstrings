@@ -8,6 +8,12 @@
             "state" : "translated",
             "value" : "%lld× tento týden"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld× esta semana"
+          }
         }
       }
     },
@@ -37,7 +43,8 @@
             "value" : "14062023"
           }
         }
-      }
+      },
+      "shouldTranslate" : false
     },
     "A review helps others find the app." : {
       "localizations" : {
@@ -45,6 +52,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Recenze pomáhá ostatním najít appku."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Una reseña ayuda a que más personas encuentren la app."
           }
         }
       }
@@ -57,7 +70,8 @@
             "value" : "A-Z"
           }
         }
-      }
+      },
+      "shouldTranslate" : false
     },
     "About" : {
       "localizations" : {
@@ -65,6 +79,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "O nás"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acerca de"
           }
         }
       }
@@ -76,6 +96,12 @@
             "state" : "translated",
             "value" : "Přidat kartičku"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agregar tarjeta"
+          }
         }
       }
     },
@@ -85,6 +111,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Přidat kartičku"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agregar tarjeta"
           }
         }
       }
@@ -96,6 +128,12 @@
             "state" : "translated",
             "value" : "Přidat kartičky ze zálohy nebo sdíleného souboru."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agrega tarjetas desde una copia de seguridad o un archivo compartido."
+          }
         }
       }
     },
@@ -105,6 +143,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Přidej svoji první kartičku"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agrega tu primera tarjeta"
           }
         }
       }
@@ -116,6 +160,12 @@
             "state" : "translated",
             "value" : "Přidáno"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agregada"
+          }
         }
       }
     },
@@ -125,6 +175,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kartičky aplikací a vstupenky na události"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjetas de aplicaciones y entradas para eventos"
           }
         }
       }
@@ -136,6 +192,12 @@
             "state" : "translated",
             "value" : "Vzhled"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apariencia"
+          }
         }
       }
     },
@@ -145,6 +207,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vyžaduje Face ID pokaždé, co otevřeš appku."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solicita Face ID cada vez que abres la app."
           }
         }
       }
@@ -156,6 +224,12 @@
             "state" : "translated",
             "value" : "Zálohovat nebo někomu poslat."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea una copia de seguridad o compártela con alguien."
+          }
         }
       }
     },
@@ -165,6 +239,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pozor na uchovávání soukromých dat."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ten cuidado al guardar información confidencial."
           }
         }
       }
@@ -176,6 +256,12 @@
             "state" : "translated",
             "value" : "Palubní lístky"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pases de abordar"
+          }
         }
       }
     },
@@ -186,6 +272,12 @@
             "state" : "translated",
             "value" : "Pro toto číslo nezle vytvořit kód."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se puede generar un código para este número"
+          }
         }
       }
     },
@@ -195,6 +287,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zrušit"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
           }
         }
       }
@@ -207,7 +305,8 @@
             "value" : "Caramelo"
           }
         }
-      }
+      },
+      "shouldTranslate" : false
     },
     "Change icon" : {
       "localizations" : {
@@ -215,6 +314,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Změnit ikonku"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambiar ícono"
           }
         }
       }
@@ -226,6 +331,12 @@
             "state" : "translated",
             "value" : "Vstup bez prohledávání tašky"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registra tu entrada sin tener que buscar en tu bolso"
+          }
         }
       }
     },
@@ -235,6 +346,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vybrat"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elegir"
           }
         }
       }
@@ -246,6 +363,12 @@
             "state" : "translated",
             "value" : "Vybrat typ kódu"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige un tipo de código"
+          }
         }
       }
     },
@@ -255,6 +378,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Typ kódu"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo de código"
           }
         }
       }
@@ -266,6 +395,12 @@
             "state" : "translated",
             "value" : "Oblíbená kavárna"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjeta de puntos de cafetería"
+          }
         }
       }
     },
@@ -275,6 +410,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Barva"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color"
           }
         }
       }
@@ -286,6 +427,12 @@
             "state" : "translated",
             "value" : "Děkujeme za stažení Kartiček"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gracias por descargar Tarjetas"
+          }
         }
       }
     },
@@ -295,6 +442,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pokračovat"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuar"
           }
         }
       }
@@ -306,6 +459,12 @@
             "state" : "translated",
             "value" : "Kopírovat číslo"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar número"
+          }
         }
       }
     },
@@ -315,6 +474,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nelze vytvořit soubor"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo crear el archivo"
           }
         }
       }
@@ -326,6 +491,12 @@
             "state" : "translated",
             "value" : "Nelze otevřít soubor"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo abrir este archivo"
+          }
         }
       }
     },
@@ -335,6 +506,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nelze přečíst soubor"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo leer este archivo"
           }
         }
       }
@@ -346,6 +523,12 @@
             "state" : "translated",
             "value" : "Tmavý"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oscuro"
+          }
         }
       }
     },
@@ -355,6 +538,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Data"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datos"
           }
         }
       }
@@ -366,6 +555,12 @@
             "state" : "translated",
             "value" : "Smazat"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar"
+          }
         }
       }
     },
@@ -375,6 +570,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Smazat %@?"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar %@?"
           }
         }
       }
@@ -406,6 +607,24 @@
                 "stringUnit" : {
                   "state" : "translated",
                   "value" : "Nadobro smazat %lld kartiček?"
+                }
+              }
+            }
+          }
+        },
+        "es-419" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "¿Eliminar definitivamente %lld tarjeta?"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "¿Eliminar definitivamente %lld tarjetas?"
                 }
               }
             }
@@ -444,6 +663,24 @@
               }
             }
           }
+        },
+        "es-419" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "¿Eliminar %lld tarjeta?"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "¿Eliminar %lld tarjetas?"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -453,6 +690,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Smazat vše"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar todo"
           }
         }
       }
@@ -464,6 +707,12 @@
             "state" : "translated",
             "value" : "Smazat všechny kartičky"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar todas las tarjetas"
+          }
         }
       }
     },
@@ -473,6 +722,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nadobro smazat"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar definitivamente"
           }
         }
       }
@@ -484,6 +739,12 @@
             "state" : "translated",
             "value" : "Smazat kartičku"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar tarjeta"
+          }
         }
       }
     },
@@ -493,6 +754,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Smazat tuto kartičku?"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Eliminar esta tarjeta?"
           }
         }
       }
@@ -504,6 +771,12 @@
             "state" : "translated",
             "value" : "Odznačit vše"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deseleccionar todo"
+          }
         }
       }
     },
@@ -513,6 +786,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Detaily"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detalles"
           }
         }
       }
@@ -524,6 +803,12 @@
             "state" : "translated",
             "value" : "Upravit"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar"
+          }
         }
       }
     },
@@ -533,6 +818,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Upravit kartičku"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar tarjeta"
           }
         }
       }
@@ -544,6 +835,12 @@
             "state" : "translated",
             "value" : "Zábava"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entretenimiento"
+          }
         }
       }
     },
@@ -553,6 +850,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Všechny kartičky a jejich fotky budou smazány z tohoto telefonu. Nelze vrátit zpět."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todas las tarjetas y sus fotos se eliminarán de este celular. Esta acción no se puede deshacer."
           }
         }
       }
@@ -564,6 +867,12 @@
             "state" : "translated",
             "value" : "Face ID není nastaveno"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID no está configurado"
+          }
         }
       }
     },
@@ -573,6 +882,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Oblíbení první"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favoritos primero"
           }
         }
       }
@@ -584,6 +899,12 @@
             "state" : "translated",
             "value" : "Jídlo a pití"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comida y bebidas"
+          }
         }
       }
     },
@@ -592,7 +913,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nejvyšší jas během skenování"
+            "value" : "Maximum jasu během skenování"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brillo máximo al escanear"
           }
         }
       }
@@ -602,7 +929,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Začít"
+            "value" : "Začínáme"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comenzar"
           }
         }
       }
@@ -614,6 +947,12 @@
             "state" : "translated",
             "value" : "Permamentka do fitka"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Membresía de gimnasio"
+          }
         }
       }
     },
@@ -623,6 +962,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zdraví a krása"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salud y belleza"
           }
         }
       }
@@ -634,6 +979,12 @@
             "state" : "translated",
             "value" : "Skrýt úplný kód"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar código completo"
+          }
         }
       }
     },
@@ -643,6 +994,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Domů"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inicio"
           }
         }
       }
@@ -654,6 +1011,12 @@
             "state" : "translated",
             "value" : "Jak to funguje"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo funciona"
+          }
         }
       }
     },
@@ -663,6 +1026,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ikonka"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ícono"
           }
         }
       }
@@ -674,6 +1043,12 @@
             "state" : "translated",
             "value" : "Nápady na začátek"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ideas para empezar"
+          }
         }
       }
     },
@@ -683,6 +1058,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Importovat kartičky"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importar tarjetas"
           }
         }
       }
@@ -694,6 +1075,12 @@
             "state" : "translated",
             "value" : "Tohle není formát aplikace Kartičky, nebo je soubor poškozený."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El archivo no es de Tarjetas o está dañado."
+          }
         }
       }
     },
@@ -703,6 +1090,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nemazat kartičky"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conservar mis tarjetas"
           }
         }
       }
@@ -714,6 +1107,12 @@
             "state" : "translated",
             "value" : "Děti a rodina"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niños y familia"
+          }
         }
       }
     },
@@ -723,6 +1122,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Jazyk"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idioma"
           }
         }
       }
@@ -734,6 +1139,12 @@
             "state" : "translated",
             "value" : "Napiš nám"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contáctanos"
+          }
         }
       }
     },
@@ -743,6 +1154,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Světlý"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claro"
           }
         }
       }
@@ -754,6 +1171,12 @@
             "state" : "translated",
             "value" : "Zamknout úpravy"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bloquear edición"
+          }
         }
       }
     },
@@ -764,6 +1187,12 @@
             "state" : "translated",
             "value" : "Zamknout pomocí Face ID"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bloquear con Face ID"
+          }
         }
       }
     },
@@ -773,6 +1202,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zamknuto, aby se předešlo nechtěným úpravám. Klikni na zámek pro změnu."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bloqueado para evitar cambios accidentales. Toca el candado para editar."
           }
         }
       }
@@ -785,7 +1220,8 @@
             "value" : "Made by SUR"
           }
         }
-      }
+      },
+      "shouldTranslate" : false
     },
     "Most store passes, 13 digits" : {
       "localizations" : {
@@ -793,6 +1229,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Většina kartiček do obchodů, 13 čísel"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La mayoría de tarjetas de tiendas, 13 dígitos"
           }
         }
       }
@@ -804,6 +1246,12 @@
             "state" : "translated",
             "value" : "Nejvíce používané"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Más usada"
+          }
         }
       }
     },
@@ -813,6 +1261,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Název"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombre"
           }
         }
       }
@@ -824,6 +1278,12 @@
             "state" : "translated",
             "value" : "Příroda"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naturaleza"
+          }
         }
       }
     },
@@ -833,6 +1293,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aby ta 11. káva byla zdarma"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No vuelvas a dejarla en casa"
           }
         }
       }
@@ -844,6 +1310,12 @@
             "state" : "translated",
             "value" : "Nová kartička"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nueva tarjeta"
+          }
         }
       }
     },
@@ -853,6 +1325,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nejnovější první"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Más recientes primero"
           }
         }
       }
@@ -864,6 +1342,12 @@
             "state" : "translated",
             "value" : "Ne"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No"
+          }
         }
       }
     },
@@ -873,6 +1357,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Žádný účet. Žádné sledování. Kartičky zůstávají u tebe v telefonu."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin cuentas. Sin rastreo. Tus tarjetas permanecen en tu celular."
           }
         }
       }
@@ -884,6 +1374,12 @@
             "state" : "translated",
             "value" : "Bez ikonky"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin ícono"
+          }
         }
       }
     },
@@ -893,6 +1389,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Žádné kartičky ke smazání"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay tarjetas para eliminar"
           }
         }
       }
@@ -904,6 +1406,12 @@
             "state" : "translated",
             "value" : "Žádné kartičky ke sdílení."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todavía no hay tarjetas para compartir."
+          }
         }
       }
     },
@@ -914,12 +1422,24 @@
             "state" : "translated",
             "value" : "Poznámky"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notas"
+          }
         }
       }
     },
     "OK" : {
       "localizations" : {
         "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "es-419" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "OK"
@@ -934,6 +1454,12 @@
             "state" : "translated",
             "value" : "Otevři nějakou kartičku a uvidíš ji tady"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre una tarjeta para verla aquí"
+          }
         }
       }
     },
@@ -943,6 +1469,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Otevřeno"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abierta"
           }
         }
       }
@@ -954,6 +1486,12 @@
             "state" : "translated",
             "value" : "Otevřeno %lld× za posledních 7 dní"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abierta %lld× en los últimos 7 días"
+          }
         }
       }
     },
@@ -963,6 +1501,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Řazení"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordenar"
           }
         }
       }
@@ -974,6 +1518,12 @@
             "state" : "translated",
             "value" : "Řazení kartiček"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordenar en la pestaña Tarjetas"
+          }
         }
       }
     },
@@ -983,6 +1533,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Číslo kartičky"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Número de tarjeta"
           }
         }
       }
@@ -994,6 +1550,12 @@
             "state" : "translated",
             "value" : "Kartičky"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjetas"
+          }
         }
       }
     },
@@ -1003,6 +1565,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kartičky %@ · Made by SUR"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjetas %@ · Made by SUR"
           }
         }
       }
@@ -1014,6 +1582,12 @@
             "state" : "translated",
             "value" : "Kartičky a lístky, písmena jsou povolena"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjetas y entradas, se permiten letras"
+          }
         }
       }
     },
@@ -1023,6 +1597,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kartičky jsou zamčené"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjetas está bloqueada"
           }
         }
       }
@@ -1034,6 +1614,12 @@
             "state" : "translated",
             "value" : "Zvířátka a domov"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mascotas y hogar"
+          }
         }
       }
     },
@@ -1043,6 +1629,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fotky"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos"
           }
         }
       }
@@ -1054,6 +1646,12 @@
             "state" : "translated",
             "value" : "Připnout"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fijar"
+          }
         }
       }
     },
@@ -1063,6 +1661,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Připnuté"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fijadas"
           }
         }
       }
@@ -1074,6 +1678,12 @@
             "state" : "translated",
             "value" : "Připnuté kartičky se objeví zde"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las tarjetas fijadas aparecerán aquí"
+          }
         }
       }
     },
@@ -1083,6 +1693,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zkus to znovu"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inténtalo de nuevo."
           }
         }
       }
@@ -1094,6 +1710,12 @@
             "state" : "translated",
             "value" : "Namiř kameru na kód na kartičce"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apunta la cámara al código de tu tarjeta"
+          }
         }
       }
     },
@@ -1103,6 +1725,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Soukromí"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacidad"
           }
         }
       }
@@ -1114,6 +1742,12 @@
             "state" : "translated",
             "value" : "Ochrana osobních údajů"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Política de privacidad"
+          }
         }
       }
     },
@@ -1123,6 +1757,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ohodnotit Kartičky"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calificar Tarjetas"
           }
         }
       }
@@ -1134,6 +1774,12 @@
             "state" : "translated",
             "value" : "Přečti si každý řádek kódu na GitHubu. Žádný skrytý kód, žádné trackery."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lee cada línea del código en GitHub. Sin código oculto ni rastreadores."
+          }
         }
       }
     },
@@ -1143,6 +1789,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Odstranit fotku"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar foto"
           }
         }
       }
@@ -1154,6 +1806,12 @@
             "state" : "translated",
             "value" : "Uložit změny"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar cambios"
+          }
         }
       }
     },
@@ -1163,6 +1821,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Uložit kartičku"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar tarjeta"
           }
         }
       }
@@ -1174,6 +1838,12 @@
             "state" : "translated",
             "value" : "Ulož si své oblíbené kartičky, vstupenky a věrnostní karty  Bez registrace, bez trackerů."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarda tus tarjetas, entradas y tarjetas de fidelización favoritas. Sin registrarte y sin rastreo."
+          }
         }
       }
     },
@@ -1183,6 +1853,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Naskenuj nebo napiš kód z kartičky, vstupenky nebo věrnostní karty."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escanea o escribe el código de una tarjeta, entrada o tarjeta de fidelización."
           }
         }
       }
@@ -1194,6 +1870,12 @@
             "state" : "translated",
             "value" : "Čtečky naskenují kód rychleji na jasné obrazovce."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los lectores de códigos escanean los códigos más rápido con una pantalla brillante."
+          }
         }
       }
     },
@@ -1203,6 +1885,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Skenování"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escanear"
           }
         }
       }
@@ -1214,6 +1902,12 @@
             "state" : "translated",
             "value" : "Hledat"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar"
+          }
         }
       }
     },
@@ -1223,6 +1917,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hledat v kartičkách…"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar tarjetas..."
           }
         }
       }
@@ -1234,6 +1934,12 @@
             "state" : "translated",
             "value" : "Vybrat vše"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar todo"
+          }
         }
       }
     },
@@ -1243,6 +1949,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nejdříve si nastav Face ID v nastavení iPhonu."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Primero configura Face ID o un código de acceso en los ajustes de tu iPhone."
           }
         }
       }
@@ -1254,6 +1966,12 @@
             "state" : "translated",
             "value" : "Nastavení"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración"
+          }
         }
       }
     },
@@ -1263,6 +1981,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sdílet kartičku"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compartir tarjeta"
           }
         }
       }
@@ -1274,6 +1998,12 @@
             "state" : "translated",
             "value" : "Sdílet kartičky"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compartir tarjetas"
+          }
         }
       }
     },
@@ -1283,6 +2013,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nákupy"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compras"
           }
         }
       }
@@ -1294,6 +2030,12 @@
             "state" : "translated",
             "value" : "Nic není shromažďováno. Tečka."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No recopilamos ningún dato. Así de simple."
+          }
         }
       }
     },
@@ -1303,6 +2045,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zobrazit úplný kód"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar código completo"
           }
         }
       }
@@ -1314,6 +2062,12 @@
             "state" : "translated",
             "value" : "Ukázat nejpoužívanější"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar las más usadas"
+          }
         }
       }
     },
@@ -1323,6 +2077,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zdrojový kód"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Código fuente"
           }
         }
       }
@@ -1334,6 +2094,12 @@
             "state" : "translated",
             "value" : "Sport"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deportes"
+          }
         }
       }
     },
@@ -1344,6 +2110,12 @@
             "state" : "translated",
             "value" : "Věrnostní karta supermarketu"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjeta de supermercado"
+          }
         }
       }
     },
@@ -1353,6 +2125,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Podpora"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayuda"
           }
         }
       }
@@ -1376,7 +2154,8 @@
             "value" : "Sur Lab"
           }
         }
-      }
+      },
+      "shouldTranslate" : false
     },
     "System" : {
       "localizations" : {
@@ -1384,6 +2163,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Systém"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistema"
           }
         }
       }
@@ -1395,6 +2180,12 @@
             "state" : "translated",
             "value" : "Klikni na %@ a vepiš číslo kartičky."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca %@ e ingresa el número de tu tarjeta."
+          }
         }
       }
     },
@@ -1404,6 +2195,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Klikni na to"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca aquí"
           }
         }
       }
@@ -1415,6 +2212,12 @@
             "state" : "translated",
             "value" : "Klikni pro skenování"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca para escanear"
+          }
         }
       }
     },
@@ -1423,7 +2226,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kód se zobrazí s nejvyšším jasem."
+            "value" : "Kód se zobrazí s maximem jasu."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El código se muestra con el brillo máximo de la pantalla."
           }
         }
       }
@@ -1435,6 +2244,12 @@
             "state" : "translated",
             "value" : "Tu, kterou používáš každý týden"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La que usas cada semana"
+          }
         }
       }
     },
@@ -1444,6 +2259,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kartička, kterou otevíráš nejvíce za posledních 7 dní."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La tarjeta que más has abierto en los últimos 7 días."
           }
         }
       }
@@ -1455,6 +2276,12 @@
             "state" : "translated",
             "value" : "Nejvíce používaná kartička se objeví na domovské obrazovce."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La tarjeta que más usas aparece en Inicio."
+          }
         }
       }
     },
@@ -1464,6 +2291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Není žádná záloha ani krok zpět. Tvoje kartičky a jejich fotky budou smazány z tohoto telefonu."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay copia de seguridad ni opción para deshacer. Tus tarjetas y sus fotos desaparecerán de este celular."
           }
         }
       }
@@ -1475,6 +2308,12 @@
             "state" : "translated",
             "value" : "Tento krok nejde vzít zpět."
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta acción no se puede deshacer."
+          }
         }
       }
     },
@@ -1484,6 +2323,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tato kartička a její fotky budou odstraněny z tohoto telefonu. Toto nelze vzít zpět."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta tarjeta y sus fotos se eliminarán de este celular. Esta acción no se puede deshacer."
           }
         }
       }
@@ -1495,6 +2340,12 @@
             "state" : "translated",
             "value" : "Jízdenky na vlak a některé letenky"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boletos de tren y algunos boletos de avión"
+          }
         }
       }
     },
@@ -1504,6 +2355,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cestování"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viajes"
           }
         }
       }
@@ -1515,6 +2372,12 @@
             "state" : "translated",
             "value" : "Raději to napíšu ručně"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingresar manualmente"
+          }
         }
       }
     },
@@ -1524,6 +2387,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Odemknout"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desbloquear"
           }
         }
       }
@@ -1535,6 +2404,12 @@
             "state" : "translated",
             "value" : "Odemknout úpravy"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desbloquear para editar"
+          }
         }
       }
     },
@@ -1544,6 +2419,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Odepnout"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desfijar"
           }
         }
       }
@@ -1555,6 +2436,12 @@
             "state" : "translated",
             "value" : "Verze %@"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versión %@"
+          }
         }
       }
     },
@@ -1564,6 +2451,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Chceš appku jako je tahle pro svoji firmu?"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Quieres una app como esta para tu negocio?"
           }
         }
       }
@@ -1575,6 +2468,12 @@
             "state" : "translated",
             "value" : "Práce a peníze"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trabajo y dinero"
+          }
         }
       }
     },
@@ -1585,6 +2484,12 @@
             "state" : "translated",
             "value" : "Ano"
           }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sí"
+          }
         }
       }
     },
@@ -1594,6 +2499,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tvoje kartička"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu tarjeta"
           }
         }
       }
