@@ -22,7 +22,7 @@ struct EmptyHomeView: View {
     // The blue "Get started" tile
     private var tile: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("Get started")
+            Text("Getting started")
                 .font(.appCaptionBold)
                 .foregroundStyle(Color.appBlue)
                 .padding(.horizontal, 10)

@@ -929,13 +929,29 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Začínáme"
+            "value" : "Začít"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Comenzar"
+          }
+        }
+      }
+    },
+    "Getting started" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Začínáme"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comenzamos"
           }
         }
       }
