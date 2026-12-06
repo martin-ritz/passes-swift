@@ -1,0 +1,1543 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "🍾" : {
+      "shouldTranslate" : false
+    },
+    "🎉" : {
+      "shouldTranslate" : false
+    },
+    "🎊" : {
+      "shouldTranslate" : false
+    },
+    "👏🏻" : {
+      "shouldTranslate" : false
+    },
+    "🥂" : {
+      "shouldTranslate" : false
+    },
+    "🥳" : {
+      "shouldTranslate" : false
+    },
+    "14062023" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "14062023"
+          }
+        }
+      }
+    },
+    "A review helps others find the app." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recenze pomáhá ostatním najít appku."
+          }
+        }
+      }
+    },
+    "A–Z" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A-Z"
+          }
+        }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O nás"
+          }
+        }
+      }
+    },
+    "Add a pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidat kartičku"
+          }
+        }
+      }
+    },
+    "Add Pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidat kartičku"
+          }
+        }
+      }
+    },
+    "Add passes from a backup or shared file." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidat kartičky ze zálohy nebo sdíleného souboru."
+          }
+        }
+      }
+    },
+    "Add your first pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidej svoji první kartičku"
+          }
+        }
+      }
+    },
+    "App passes and event tickets" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartičky aplikací a vstupenky na události"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vzhled"
+          }
+        }
+      }
+    },
+    "Asks for Face ID every time you open the app." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyžaduje Face ID pokaždé, co otevřeš appku."
+          }
+        }
+      }
+    },
+    "Back up or send to someone." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zálohovat nebo někomu poslat."
+          }
+        }
+      }
+    },
+    "Be mindful about storing sensitive data." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pozor na uchovávání soukromých dat."
+          }
+        }
+      }
+    },
+    "Boarding passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Palubní lístky"
+          }
+        }
+      }
+    },
+    "Can't make a code for this number" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro toto číslo nezle vytvořit kód."
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zrušit"
+          }
+        }
+      }
+    },
+    "Caramelo" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caramelo"
+          }
+        }
+      }
+    },
+    "Change icon" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Změnit ikonku"
+          }
+        }
+      }
+    },
+    "Check in without digging through your bag" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup bez prohledávání tašky"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vybrat"
+          }
+        }
+      }
+    },
+    "Choose a code type" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vybrat typ kódu"
+          }
+        }
+      }
+    },
+    "Code type" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typ kódu"
+          }
+        }
+      }
+    },
+    "Coffee shop rewards" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oblíbená kavárna"
+          }
+        }
+      }
+    },
+    "Color" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barva"
+          }
+        }
+      }
+    },
+    "Congrats on getting Passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Děkujeme za stažení Kartiček"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokračovat"
+          }
+        }
+      }
+    },
+    "Copy number" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopírovat číslo"
+          }
+        }
+      }
+    },
+    "Couldn't create the file" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nelze vytvořit soubor"
+          }
+        }
+      }
+    },
+    "Couldn't open this file" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nelze otevřít soubor"
+          }
+        }
+      }
+    },
+    "Couldn't read this file" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nelze přečíst soubor"
+          }
+        }
+      }
+    },
+    "Dark" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tmavý"
+          }
+        }
+      }
+    },
+    "Data" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smazat"
+          }
+        }
+      }
+    },
+    "Delete %@?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smazat %@?"
+          }
+        }
+      }
+    },
+    "Delete %lld passes for good?" : {
+      "localizations" : {
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nadobro smazat %lld kartičky?"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nadobro smazat %lld kartiček?"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nadobro smazat %lld kartičku?"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nadobro smazat %lld kartiček?"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Delete %lld passes?" : {
+      "localizations" : {
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Smazat %lld kartičky?"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Smazat %lld kartiček?"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Smazat %lld kartičku?"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Smazat %lld kartiček?"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Delete all" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smazat vše"
+          }
+        }
+      }
+    },
+    "Delete all passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smazat všechny kartičky"
+          }
+        }
+      }
+    },
+    "Delete for good" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nadobro smazat"
+          }
+        }
+      }
+    },
+    "Delete pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smazat kartičku"
+          }
+        }
+      }
+    },
+    "Delete this pass?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smazat tuto kartičku?"
+          }
+        }
+      }
+    },
+    "Deselect all" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odznačit vše"
+          }
+        }
+      }
+    },
+    "Details" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detaily"
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upravit"
+          }
+        }
+      }
+    },
+    "Edit pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upravit kartičku"
+          }
+        }
+      }
+    },
+    "Entertainment" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zábava"
+          }
+        }
+      }
+    },
+    "Every pass and its photos will be removed from this phone. This can't be undone." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Všechny kartičky a jejich fotky budou smazány z tohoto telefonu. Nelze vrátit zpět."
+          }
+        }
+      }
+    },
+    "Face ID isn't set up" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID není nastaveno"
+          }
+        }
+      }
+    },
+    "Favorites first" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oblíbení první"
+          }
+        }
+      }
+    },
+    "Food & drink" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jídlo a pití"
+          }
+        }
+      }
+    },
+    "Full brightness while scanning" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nejvyšší jas během skenování"
+          }
+        }
+      }
+    },
+    "Get started" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Začít"
+          }
+        }
+      }
+    },
+    "Gym membership" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permamentka do fitka"
+          }
+        }
+      }
+    },
+    "Health & beauty" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zdraví a krása"
+          }
+        }
+      }
+    },
+    "Hide full code" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skrýt úplný kód"
+          }
+        }
+      }
+    },
+    "Home" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Domů"
+          }
+        }
+      }
+    },
+    "How it works" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak to funguje"
+          }
+        }
+      }
+    },
+    "Icon" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikonka"
+          }
+        }
+      }
+    },
+    "Ideas to start with" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nápady na začátek"
+          }
+        }
+      }
+    },
+    "Import passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importovat kartičky"
+          }
+        }
+      }
+    },
+    "It isn't a Passes file, or it's damaged." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tohle není formát aplikace Kartičky, nebo je soubor poškozený."
+          }
+        }
+      }
+    },
+    "Keep my passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nemazat kartičky"
+          }
+        }
+      }
+    },
+    "Kids & family" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Děti a rodina"
+          }
+        }
+      }
+    },
+    "Language" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jazyk"
+          }
+        }
+      }
+    },
+    "Light" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Světlý"
+          }
+        }
+      }
+    },
+    "Lock number" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknout úpravy"
+          }
+        }
+      }
+    },
+    "Lock with Face ID" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknout pomocí Face ID"
+          }
+        }
+      }
+    },
+    "Locked to prevent accidental changes. Tap the lock to edit." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknuto, aby se předešlo nechtěným úpravám. Klikni na zámek pro změnu."
+          }
+        }
+      }
+    },
+    "Made by SUR" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Made by SUR"
+          }
+        }
+      }
+    },
+    "madebysur.com" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "madebysur.com"
+          }
+        }
+      }
+    },
+    "Most store passes, 13 digits" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Většina kartiček do obchodů, 13 čísel"
+          }
+        }
+      }
+    },
+    "Most used" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nejvíce popužívané"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Název"
+          }
+        }
+      }
+    },
+    "Nature" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Příroda"
+          }
+        }
+      }
+    },
+    "Never forget it at home again" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby ta 11. káva byla zdarma"
+          }
+        }
+      }
+    },
+    "New pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová kartička"
+          }
+        }
+      }
+    },
+    "Newest first" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nejnovější první"
+          }
+        }
+      }
+    },
+    "No account. No tracking. Your passes stay on your phone." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Žádný účet. Žádné sledování. Kartičky zůstávají u tebe v telefonu."
+          }
+        }
+      }
+    },
+    "No icon" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez ikonky"
+          }
+        }
+      }
+    },
+    "No passes to delete" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Žádné kartičky ke smazání"
+          }
+        }
+      }
+    },
+    "No passes to share yet." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Žádné kartičky ke sdílení."
+          }
+        }
+      }
+    },
+    "Notes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poznámky"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Open a pass to see it here" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevři nějakou kartičku a uvidíš ji tady"
+          }
+        }
+      }
+    },
+    "Opened %lld× in the last 7 days" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřeno %lld× za posledních 7 dní"
+          }
+        }
+      }
+    },
+    "Order" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Řazení"
+          }
+        }
+      }
+    },
+    "Order on the Passes tab" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Řazení kartiček"
+          }
+        }
+      }
+    },
+    "Pass number" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Číslo kartičky"
+          }
+        }
+      }
+    },
+    "Passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartičky"
+          }
+        }
+      }
+    },
+    "Passes %@ · Made by SUR" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartičky %@ · Made by SUR"
+          }
+        }
+      }
+    },
+    "Passes and tickets, letters allowed" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartičky a lístky, písmena jsou povolena"
+          }
+        }
+      }
+    },
+    "Passes is locked" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartičky jsou zamčené"
+          }
+        }
+      }
+    },
+    "Pets & home" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zvířátka a domov"
+          }
+        }
+      }
+    },
+    "Photos" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotky"
+          }
+        }
+      }
+    },
+    "Pin" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připnout"
+          }
+        }
+      }
+    },
+    "Pinned" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připnuté"
+          }
+        }
+      }
+    },
+    "Pinned passes will appear here" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připnuté kartičky se objeví zde"
+          }
+        }
+      }
+    },
+    "Please try again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zkus to znovu"
+          }
+        }
+      }
+    },
+    "Point the camera at the code on your pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Namiř kameru na kód na kartičce"
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soukromí"
+          }
+        }
+      }
+    },
+    "Privacy policy" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ochrana osobních údajů"
+          }
+        }
+      }
+    },
+    "Rate Passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohodnotit Kartičky"
+          }
+        }
+      }
+    },
+    "Read every line on GitHub. No hidden code, no trackers." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přečti si každý řádek kódu na GitHubu. Žádný skrytý kód, žádné trackery."
+          }
+        }
+      }
+    },
+    "Remove photo" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odstranit fotku"
+          }
+        }
+      }
+    },
+    "Save changes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uložit změny"
+          }
+        }
+      }
+    },
+    "Save pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uložit kartičku"
+          }
+        }
+      }
+    },
+    "Save your favorite passes, tickets and loyalty cards. No signup, no tracking." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ulož si své oblíbené kartičky, vstupenky a věrnostní karty  Bez registrace, bez trackerů."
+          }
+        }
+      }
+    },
+    "Scan or type in the code from a pass, ticket or loyalty card." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naskenuj nebo napiš kód z kartičky, vstupenky nebo věrnostní karty."
+          }
+        }
+      }
+    },
+    "Scanners read codes faster on a bright screen." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Čtečky naskenují kód rychleji na jasné obrazovce."
+          }
+        }
+      }
+    },
+    "Scanning" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skenování"
+          }
+        }
+      }
+    },
+    "Search" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hledat"
+          }
+        }
+      }
+    },
+    "Search through passes..." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hledat v kartičkách…"
+          }
+        }
+      }
+    },
+    "Select all" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vybrat vše"
+          }
+        }
+      }
+    },
+    "Set up Face ID or a passcode in the iPhone's Settings first." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nejdříve si nastav Face ID v nastavení iPhonu."
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nastavení"
+          }
+        }
+      }
+    },
+    "Share pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sdílet kartičku"
+          }
+        }
+      }
+    },
+    "Share passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sdílet kartičky"
+          }
+        }
+      }
+    },
+    "Shopping" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nákupy"
+          }
+        }
+      }
+    },
+    "Short. Nothing is collected." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nic není shromažďováno. Tečka."
+          }
+        }
+      }
+    },
+    "Show full code" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazit úplný kód"
+          }
+        }
+      }
+    },
+    "Show Most Used" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukázat nejpoužívanější"
+          }
+        }
+      }
+    },
+    "Source code" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zdrojový kód"
+          }
+        }
+      }
+    },
+    "Sport" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sport"
+          }
+        }
+      }
+    },
+    "Supermarket card" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Věrnostní karta supermarketu"
+          }
+        }
+      }
+    },
+    "Support" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podpora"
+          }
+        }
+      }
+    },
+    "support@madebysur.com" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "support@madebysur.com"
+          }
+        }
+      },
+      "shouldTranslate" : false
+    },
+    "SUR Lab" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sur Lab"
+          }
+        }
+      }
+    },
+    "System" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systém"
+          }
+        }
+      }
+    },
+    "Tap %@ and type the number from your card." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klikni na %@ a vepiš číslo kartičky."
+          }
+        }
+      }
+    },
+    "Tap it" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klikni na to"
+          }
+        }
+      }
+    },
+    "Tap to scan" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klikni pro skenování"
+          }
+        }
+      }
+    },
+    "The code opens at full screen brightness." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kód se zobrazí s nejvyšším jasem."
+          }
+        }
+      }
+    },
+    "The one you use every week" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu, kterou používáš každý týden"
+          }
+        }
+      }
+    },
+    "The pass you open most in the last 7 days." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartička, kterou otevíráš nejvíce za posledních 7 dní."
+          }
+        }
+      }
+    },
+    "The pass you use the most appears on Home." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nejvíce používaná kartička se objeví na domovské obrazovce."
+          }
+        }
+      }
+    },
+    "There's no backup and no undo. Your passes and their photos will be gone from this phone." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Není žádná záloha ani krok zpět. Tvoje kartičky a jejich fotky budou smazány z tohoto telefonu."
+          }
+        }
+      }
+    },
+    "This can't be undone." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento krok nejde vzít zpět."
+          }
+        }
+      }
+    },
+    "This pass and its photos will be removed from this phone. This can't be undone." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tato kartička a její fotky budou odstraněny z tohoto telefonu. Toto nelze vzít zpět."
+          }
+        }
+      }
+    },
+    "Train and some plane tickets" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jízdenky na vlak a některé letenky"
+          }
+        }
+      }
+    },
+    "Travel" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cestování"
+          }
+        }
+      }
+    },
+    "Type it in instead" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raději to napíšu ručně"
+          }
+        }
+      }
+    },
+    "Unlock" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemknout"
+          }
+        }
+      }
+    },
+    "Unlock number" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemknout úpravy"
+          }
+        }
+      }
+    },
+    "Unpin" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odepnout"
+          }
+        }
+      }
+    },
+    "Version %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verze %@"
+          }
+        }
+      }
+    },
+    "Work & money" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Práce a peníze"
+          }
+        }
+      }
+    },
+    "Your Pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tvoje kartička"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.3"
+}

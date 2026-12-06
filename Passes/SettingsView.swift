@@ -31,6 +31,14 @@ struct SettingsView: View {
     private var appVersion: String {
         Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0"
     }
+    
+    @Environment(\.openURL) private var openURL
+    
+    private var appLanguageName: String {
+        let code = Bundle.main.preferredLocalizations.first ?? "en"
+        let name = Locale(identifier: code).localizedString(forLanguageCode: code) ?? "English"
+        return name.capitalized
+    }
 
     var body: some View {
         NavigationStack {
@@ -78,7 +86,25 @@ struct SettingsView: View {
                     .pickerStyle(.segmented)
                     .padding(8)
                     .background(colorScheme == .dark ? Color.white.opacity(0.08) : Color.appGrey.opacity(0.06), in: RoundedRectangle(cornerRadius: 16))
-
+                    
+                    
+                    Button {
+                        if let url = URL(string: UIApplication.openSettingsURLString) {
+                            openURL(url)
+                        }
+                    } label: {
+                        HStack(spacing: 12) {
+                            SettingsIcon(symbol: "globe", color: .appGrey)
+                            Text("Language")
+                            Spacer()
+                            Text(appLanguageName)
+                            Image(systemName: "chevron.right")
+                                .foregroundStyle(.tertiary)
+                        }
+                        .contentShape(Rectangle())
+                    }
+                    .foregroundStyle(.primary)
+                    .settingsTile(.appGrey)
                     
                     sectionTitle("Privacy")
                     Toggle(isOn: faceIDBinding) {
@@ -295,7 +321,7 @@ struct SettingsView: View {
 
     // MARK: - Helpers (inside the struct, after body)
 
-    private func sectionTitle(_ text: String) -> some View {
+    private func sectionTitle(_ text: LocalizedStringKey) -> some View {
         Text(text)
             .font(.appSubheadlineBold)
             .foregroundStyle(.secondary)
@@ -303,7 +329,7 @@ struct SettingsView: View {
             .padding(.leading, 4)
     }
 
-    private func rowText(_ title: String, _ subtitle: String) -> some View {
+    private func rowText(_ title: LocalizedStringKey, _ subtitle: LocalizedStringKey) -> some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(title)
                 .font(.appBodyMedium)
@@ -312,25 +338,6 @@ struct SettingsView: View {
                 .foregroundStyle(.secondary)
         }
         .multilineTextAlignment(.leading)
-    }
-
-    private func soonRow(symbol: String, color: Color, title: String, subtitle: String) -> some View {
-        HStack(spacing: 12) {
-            SettingsIcon(symbol: symbol, color: color)
-            rowText(title, subtitle)
-            Spacer()
-            soonPill
-        }
-        .settingsTile(color)
-    }
-
-    private var soonPill: some View {
-        Text("Soon")
-            .font(.appCaptionBold)
-            .foregroundStyle(.secondary)
-            .padding(.horizontal, 8)
-            .padding(.vertical, 3)
-            .background(Color.primary.opacity(0.06), in: Capsule())
     }
     
     /// Turning the lock on asks for Face ID once, so nobody locks themselves out

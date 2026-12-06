@@ -8,6 +8,7 @@
     "development": "en",
     "supported": [
       "Base",
+      "cs",
     ],
   },
   "files": [
@@ -73,7 +74,7 @@
         "LD_RUNPATH_SEARCH_PATHS": "@executable_path/Frameworks",
         "LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]": "@executable_path/../Frameworks",
         "MACOSX_DEPLOYMENT_TARGET": "27.2",
-        "MARKETING_VERSION": "1.1",
+        "MARKETING_VERSION": "1.2",
         "PRODUCT_BUNDLE_IDENTIFIER": "com.caramelouniverse.passes",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "REGISTER_APP_GROUPS": "YES",
@@ -151,6 +152,7 @@
     "ONLY_ACTIVE_ARCH[config=Debug]": "YES",
     "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG $(inherited)",
     "SWIFT_COMPILATION_MODE[config=Release]": "wholemodule",
+    "SWIFT_EMIT_LOC_STRINGS": "YES",
     "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone",
   },
   "last-upgrade": "27.2",

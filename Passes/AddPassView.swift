@@ -8,7 +8,6 @@
 import SwiftUI
 import SwiftData
 import PhotosUI
-import SwiftUI
 
 /// Places views next to each other and wraps to a new line when one doesn't fit,
 /// like flex-wrap: wrap in CSS.
@@ -151,13 +150,13 @@ struct AddPassView: View {
                         
                         VStack(alignment: .leading, spacing: 8) {
                             Text("Code type")
-                                .font(.appSubheadlineBold)
+                                .font(.appLabel)
 
                             Button {
                                 showCodeTypes = true
                             } label: {
                                 HStack {
-                                    Text(CodeOption.label(for: codeType) ?? "Choose")
+                                    Text(CodeOption.label(for: codeType) ?? String(localized: "Choose"))
                                         .foregroundStyle(CodeOption.label(for: codeType) == nil ? .secondary : .primary)
                                     Spacer()
                                     Image(systemName: "chevron.right")
@@ -177,7 +176,7 @@ struct AddPassView: View {
                                     .presentationDetents([.medium, .large])
                             }
                             
-                            if codeType.isEmpty {                       // ← new
+                            if codeType.isEmpty {
                                     Text("Choose a code type")
                                         .font(.appCaption)
                                         .foregroundStyle(.red)
@@ -187,12 +186,12 @@ struct AddPassView: View {
                         
                         VStack(alignment: .leading, spacing: 8) {
                             Text("Color")
-                                .font(.appSubheadlineBold)
+                                .font(.appLabel)
                             HStack {
                                 Text(colorHex)
                                     .fontDesign(.monospaced)
                                 Spacer()
-                                ColorPicker("Colour",
+                                ColorPicker("Color",
                                             selection: Binding(
                                                 get: { Color(hex: colorHex) },
                                                 set: { colorHex = $0.toHex() }
@@ -210,7 +209,7 @@ struct AddPassView: View {
                         
                         VStack(alignment: .leading, spacing: 8) {
                             Text("Icon")
-                                .font(.appSubheadlineBold)
+                                .font(.appLabel)
 
                             Button {
                                 showingIconPicker = true
@@ -243,7 +242,7 @@ struct AddPassView: View {
                         
                         VStack(alignment: .leading, spacing: 8) {
                             Text("Photos")
-                                .font(.appSubheadlineBold)
+                                .font(.appLabel)
 
                             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 3), spacing: 8) {
                                 ForEach(photos) { item in
