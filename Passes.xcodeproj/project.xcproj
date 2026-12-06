@@ -62,7 +62,7 @@
         "INFOPLIST_KEY_CFBundleDisplayName[config=Debug]": "DEV Passes",
         "INFOPLIST_KEY_CFBundleDisplayName[config=Release]": "Passes",
         "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.shopping",
-        "INFOPLIST_KEY_NSCameraUsageDescription": "Passes uses the camera to scan the code on your cards and tickets.",
+        "INFOPLIST_KEY_NSCameraUsageDescription": "Passes uses the camera to scan the code on your passes and tickets.",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]": "YES",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]": "YES",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]": "YES",

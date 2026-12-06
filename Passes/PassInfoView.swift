@@ -283,11 +283,11 @@ struct PassInfoView: View {
         let name = card.storeName
             .replacingOccurrences(of: "/", with: "-")
             .replacingOccurrences(of: ":", with: "-")
-        if let url = try? PassesFile.write([card], fileName: name.isEmpty ? "Pass" : name) {
+        if let url = try? PassesFile.write([card], fileName: name.isEmpty ? String(localized: "Pass") : name) {
             sharedFile = SharedFile(
                 url: url,
                 title: card.storeName,
-                message: "Here's my \(card.storeName) pass. Tap the file to add it in Passes."
+                message: String(localized: "Here's my \(card.storeName) pass. Tap the file to add it in Passes.")
             )
         }
     }

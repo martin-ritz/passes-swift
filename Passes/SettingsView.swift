@@ -355,7 +355,7 @@ struct SettingsView: View {
                     return
                 }
                 Task {
-                    switch await AppLock.checkOwner(reason: "Turn on the lock for Passes") {
+                    switch await AppLock.checkOwner(reason: String(localized: "Turn on the lock for Passes")) {
                     case .success: faceIDLock = true
                     case .unavailable: faceIDUnavailable = true
                     case .failed: break
@@ -366,14 +366,14 @@ struct SettingsView: View {
     }
 
     private func exportPasses() {
-        let name = "Passes – " + Date.now.formatted(.dateTime.day().month(.abbreviated).year())
+        let name = String(localized: "Passes – \(Date.now.formatted(.dateTime.day().month(.abbreviated).year()))")
         if let url = try? PassesFile.write(cards, fileName: name) {
             sharedFile = SharedFile(
                 url: url,
-                title: cards.count == 1 ? "1 pass" : "\(cards.count) passes",
+                title: String(localized: "\(cards.count) passes"),
                 message: cards.count == 1
-                    ? "Here's my pass. Tap the file to add it in Passes."
-                    : "Here are my passes. Tap the file to add them in Passes."
+                    ? String(localized: "Here's my pass. Tap the file to add it in Passes.")
+                    : String(localized: "Here are my passes. Tap the file to add them in Passes.")
             )
         } else {
             exportFailed = true

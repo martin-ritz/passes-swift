@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import SwiftData
 
 struct ContentView: View {
     @AppStorage("appearance") private var appearance = "system"
@@ -23,6 +24,11 @@ struct ContentView: View {
         default: nil
         }
     }
+    
+    //v1.2 fix below, delete for 1.3
+    @Environment(\.modelContext) private var modelContext
+    @AppStorage("didRepairCodeTypes") private var didRepairCodeTypes = false
+    //v1.2 fix above, delete for 1.3
 
     var body: some View {
         TabView {
@@ -38,7 +44,7 @@ struct ContentView: View {
             Tab(role: .search) {
                 NavigationStack {
                     SearchView(query: query)
-                        .searchable(text: $query, prompt: "Search through passes...")
+                        .searchable(text: $query, prompt: "Search through passes and notes...")
                 }
             }
         }
@@ -59,6 +65,15 @@ struct ContentView: View {
                 openFailed = true
             }
         }
+        
+        //v1.2 fix below, delete for 1.3
+        .task {
+            guard !didRepairCodeTypes else { return }
+            OneTimeFixes.repairCodeTypes(in: modelContext)
+            didRepairCodeTypes = true
+        }
+        //v1.2 fix above, delete for 1.3
+        
         .sheet(item: $fileToImport) { item in
             ImportPassesView(file: item.file)
         }
@@ -72,4 +87,5 @@ struct ContentView: View {
 
 #Preview {
     ContentView()
+        .modelContainer(for: [Pass.self, PassPhoto.self], inMemory: true)
 }

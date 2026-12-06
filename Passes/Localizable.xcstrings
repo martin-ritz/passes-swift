@@ -1,6 +1,244 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "%@ · %lld photos" : {
+      "localizations" : {
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ · %lld fotky"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ · %lld fotek"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ · %lld fotka"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ · %lld fotek"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$@ · %2$lld photo"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$@ · %2$lld photos"
+                }
+              }
+            }
+          }
+        },
+        "es-419" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ · %lld foto"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ · %lld fotos"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld already on this phone." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z toho %lld už máš v telefonu."
+          }
+        },
+        "es-419" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ya está en este celular."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ya están en este celular."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld passes" : {
+      "localizations" : {
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kartičky"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kartiček"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kartička"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kartiček"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld pass"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "new",
+                  "value" : "%lld passes"
+                }
+              }
+            }
+          }
+        },
+        "es-419" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld pase"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld pases"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld passes in this file." : {
+      "localizations" : {
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kartičky v tomto souboru."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kartiček v tomto souboru."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kartička v tomto souboru."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kartiček v tomto souboru."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld pass in this file."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "new",
+                  "value" : "%lld passes in this file."
+                }
+              }
+            }
+          }
+        },
+        "es-419" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld pase en este archivo."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld pases en este archivo."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "%lld× this week" : {
       "localizations" : {
         "cs" : {
@@ -78,13 +316,83 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O nás"
+            "value" : "O aplikaci"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Acerca de"
+          }
+        }
+      }
+    },
+    "Add %lld passes" : {
+      "localizations" : {
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Přidat %lld kartičky"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Přidat %lld kartiček"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Přidat %lld kartičku"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Přidat %lld kartiček"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Add %lld pass"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "new",
+                  "value" : "Add %lld passes"
+                }
+              }
+            }
+          }
+        },
+        "es-419" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Agregar %lld pase"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Agregar %lld pases"
+                }
+              }
+            }
           }
         }
       }
@@ -100,7 +408,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar tarjeta"
+            "value" : "Agregar pase"
           }
         }
       }
@@ -116,7 +424,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar tarjeta"
+            "value" : "Agregar pase"
           }
         }
       }
@@ -132,7 +440,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega tarjetas desde una copia de seguridad o un archivo compartido."
+            "value" : "Agrega pases desde una copia de seguridad o un archivo compartido."
           }
         }
       }
@@ -148,7 +456,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agrega tu primera tarjeta"
+            "value" : "Agrega tu primer pase"
           }
         }
       }
@@ -164,7 +472,23 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregada"
+            "value" : "Agregado"
+          }
+        }
+      }
+    },
+    "Already in your passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Už ji máš v kartičkách"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ya está en tus pases"
           }
         }
       }
@@ -174,13 +498,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kartičky aplikací a vstupenky na události"
+            "value" : "Kartičky aplikací a vstupenky na akce"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarjetas de aplicaciones y entradas para eventos"
+            "value" : "Pases de apps y boletos para eventos"
           }
         }
       }
@@ -206,13 +530,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vyžaduje Face ID pokaždé, co otevřeš appku."
+            "value" : "Vyžaduje Face ID pokaždé, když otevřeš appku."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Solicita Face ID cada vez que abres la app."
+            "value" : "Pide Face ID cada vez que abres la app."
           }
         }
       }
@@ -228,7 +552,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Crea una copia de seguridad o compártela con alguien."
+            "value" : "Haz una copia de seguridad o envíalos a alguien."
           }
         }
       }
@@ -270,7 +594,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro toto číslo nezle vytvořit kód."
+            "value" : "Pro toto číslo nelze vytvořit kód."
           }
         },
         "es-419" : {
@@ -335,7 +659,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Registra tu entrada sin tener que buscar en tu bolso"
+            "value" : "Entra sin tener que buscar en la maleta"
           }
         }
       }
@@ -361,13 +685,77 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vybrat typ kódu"
+            "value" : "Vyber typ kódu"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Elige un tipo de código"
+          }
+        }
+      }
+    },
+    "Choose passes to add" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyber kartičky k přidání"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige los pases que quieres agregar"
+          }
+        }
+      }
+    },
+    "Codabar allows digits and - $ : / . +" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codabar povoluje číslice a - $ : / . +"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codabar permite dígitos y - $ : / . +"
+          }
+        }
+      }
+    },
+    "Code 39 allows A–Z, 0–9, spaces and - . $ / + %" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code 39 povoluje A–Z, 0–9, mezery a - . $ / + %"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code 39 permite A–Z, 0–9, espacios y - . $ / + %"
+          }
+        }
+      }
+    },
+    "Code 128 can't show letters with accents." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code 128 neumí písmena s diakritikou."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code 128 no admite letras con acentos."
           }
         }
       }
@@ -399,7 +787,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarjeta de puntos de cafetería"
+            "value" : "Recompensas de cafetería"
           }
         }
       }
@@ -431,7 +819,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gracias por descargar Tarjetas"
+            "value" : "Gracias por descargar Pases"
           }
         }
       }
@@ -575,7 +963,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eliminar %@?"
+            "value" : "¿Eliminar %@?"
           }
         }
       }
@@ -618,13 +1006,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "¿Eliminar definitivamente %lld tarjeta?"
+                  "value" : "¿Eliminar definitivamente %lld pase?"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "¿Eliminar definitivamente %lld tarjetas?"
+                  "value" : "¿Eliminar definitivamente %lld pases?"
                 }
               }
             }
@@ -670,13 +1058,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "¿Eliminar %lld tarjeta?"
+                  "value" : "¿Eliminar %lld pase?"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "¿Eliminar %lld tarjetas?"
+                  "value" : "¿Eliminar %lld pases?"
                 }
               }
             }
@@ -711,7 +1099,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eliminar todas las tarjetas"
+            "value" : "Eliminar todos los pases"
           }
         }
       }
@@ -743,7 +1131,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eliminar tarjeta"
+            "value" : "Eliminar pase"
           }
         }
       }
@@ -759,7 +1147,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Eliminar esta tarjeta?"
+            "value" : "¿Eliminar este pase?"
           }
         }
       }
@@ -796,6 +1184,38 @@
         }
       }
     },
+    "EAN-8 needs exactly 8 digits." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EAN-8 potřebuje přesně 8 číslic."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EAN-8 necesita exactamente 8 dígitos."
+          }
+        }
+      }
+    },
+    "EAN-13 needs exactly 13 digits." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EAN-13 potřebuje přesně 13 číslic."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EAN-13 necesita exactamente 13 dígitos."
+          }
+        }
+      }
+    },
     "Edit" : {
       "localizations" : {
         "cs" : {
@@ -823,7 +1243,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Editar tarjeta"
+            "value" : "Editar pase"
           }
         }
       }
@@ -849,13 +1269,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Všechny kartičky a jejich fotky budou smazány z tohoto telefonu. Nelze vrátit zpět."
+            "value" : "Všechny kartičky a jejich fotky budou smazány z tohoto telefonu. Tento krok nejde vzít zpět."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todas las tarjetas y sus fotos se eliminarán de este celular. Esta acción no se puede deshacer."
+            "value" : "Todos los pases y sus fotos se eliminarán de este celular. Esta acción no se puede deshacer."
           }
         }
       }
@@ -881,7 +1301,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oblíbení první"
+            "value" : "Oblíbené první"
           }
         },
         "es-419" : {
@@ -951,7 +1371,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Comenzamos"
+            "value" : "Primeros pasos"
           }
         }
       }
@@ -961,7 +1381,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permamentka do fitka"
+            "value" : "Permanentka do fitka"
           }
         },
         "es-419" : {
@@ -984,6 +1404,54 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Salud y belleza"
+          }
+        }
+      }
+    },
+    "Here are my passes. Tap the file to add them in Passes." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posílám ti kartičky. Klepni na soubor a přidej si je do Kartiček."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Te mando mis pases. Toca el archivo para agregarlos a Pases."
+          }
+        }
+      }
+    },
+    "Here's my %@ pass. Tap the file to add it in Passes." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posílám ti kartičku %@. Klepni na soubor a přidej si ji do Kartiček."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Te mando mi pase de %@. Toca el archivo para agregarlo a Pases."
+          }
+        }
+      }
+    },
+    "Here's my pass. Tap the file to add it in Passes." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posílám ti kartičku. Klepni na soubor a přidej si ji do Kartiček."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Te mando mi pase. Toca el archivo para agregarlo a Pases."
           }
         }
       }
@@ -1079,7 +1547,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Importar tarjetas"
+            "value" : "Importar pases"
           }
         }
       }
@@ -1089,13 +1557,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tohle není formát aplikace Kartičky, nebo je soubor poškozený."
+            "value" : "Tohle není soubor Kartiček, nebo je poškozený."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El archivo no es de Tarjetas o está dañado."
+            "value" : "El archivo no es de Pases o está dañado."
           }
         }
       }
@@ -1111,7 +1579,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conservar mis tarjetas"
+            "value" : "Conservar mis pases"
           }
         }
       }
@@ -1159,7 +1627,23 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Contáctanos"
+            "value" : "Escríbenos"
+          }
+        }
+      }
+    },
+    "Libraries and some memberships" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Knihovny a některá členství"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bibliotecas y algunas membresías"
           }
         }
       }
@@ -1217,7 +1701,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zamknuto, aby se předešlo nechtěným úpravám. Klikni na zámek pro změnu."
+            "value" : "Zamknuto, aby se předešlo nechtěným úpravám. Klepni na zámek pro změnu."
           }
         },
         "es-419" : {
@@ -1244,13 +1728,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Většina kartiček do obchodů, 13 čísel"
+            "value" : "Většina kartiček do obchodů, 13 číslic"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La mayoría de tarjetas de tiendas, 13 dígitos"
+            "value" : "La mayoría de pases de tiendas, 13 dígitos"
           }
         }
       }
@@ -1266,7 +1750,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Más usada"
+            "value" : "Más usado"
           }
         }
       }
@@ -1314,7 +1798,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No vuelvas a dejarla en casa"
+            "value" : "Que no se te vuelva a quedar en la casa"
           }
         }
       }
@@ -1330,7 +1814,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nueva tarjeta"
+            "value" : "Nuevo pase"
           }
         }
       }
@@ -1378,7 +1862,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sin cuentas. Sin rastreo. Tus tarjetas permanecen en tu celular."
+            "value" : "Sin cuenta. Sin rastreo. Tus pases se quedan en tu celular."
           }
         }
       }
@@ -1410,7 +1894,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No hay tarjetas para eliminar"
+            "value" : "No hay pases para eliminar"
           }
         }
       }
@@ -1420,13 +1904,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Žádné kartičky ke sdílení."
+            "value" : "Zatím žádné kartičky ke sdílení."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todavía no hay tarjetas para compartir."
+            "value" : "Todavía no hay pases para compartir."
           }
         }
       }
@@ -1463,6 +1947,22 @@
         }
       }
     },
+    "Older store passes and memberships" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starší věrnostní kartičky a členství"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pases de tienda antiguos y membresías"
+          }
+        }
+      }
+    },
     "Open a pass to see it here" : {
       "localizations" : {
         "cs" : {
@@ -1474,7 +1974,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abre una tarjeta para verla aquí"
+            "value" : "Abre un pase para verlo aquí"
           }
         }
       }
@@ -1490,7 +1990,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abierta"
+            "value" : "Abierto"
           }
         }
       }
@@ -1506,7 +2006,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abierta %lld× en los últimos 7 días"
+            "value" : "Abierto %lld× en los últimos 7 días"
           }
         }
       }
@@ -1522,7 +2022,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ordenar"
+            "value" : "Orden"
           }
         }
       }
@@ -1538,7 +2038,23 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ordenar en la pestaña Tarjetas"
+            "value" : "Orden en la pestaña Pases"
+          }
+        }
+      }
+    },
+    "Pass" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartička"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pase"
           }
         }
       }
@@ -1554,7 +2070,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Número de tarjeta"
+            "value" : "Número de pase"
           }
         }
       }
@@ -1570,7 +2086,23 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarjetas"
+            "value" : "Pases"
+          }
+        }
+      }
+    },
+    "Passes – %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartičky – %@"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pases – %@"
           }
         }
       }
@@ -1586,7 +2118,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarjetas %@ · Made by SUR"
+            "value" : "Pases %@ · Made by SUR"
           }
         }
       }
@@ -1596,13 +2128,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kartičky a lístky, písmena jsou povolena"
+            "value" : "Kartičky a vstupenky, i s písmeny"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarjetas y entradas, se permiten letras"
+            "value" : "Pases y boletos, admite letras"
           }
         }
       }
@@ -1618,7 +2150,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarjetas está bloqueada"
+            "value" : "Pases está bloqueada"
           }
         }
       }
@@ -1682,7 +2214,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fijadas"
+            "value" : "Fijados"
           }
         }
       }
@@ -1698,7 +2230,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las tarjetas fijadas aparecerán aquí"
+            "value" : "Los pases fijados aparecerán aquí"
           }
         }
       }
@@ -1708,7 +2240,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zkus to znovu"
+            "value" : "Zkus to znovu."
           }
         },
         "es-419" : {
@@ -1730,7 +2262,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apunta la cámara al código de tu tarjeta"
+            "value" : "Apunta la cámara al código de tu pase"
           }
         }
       }
@@ -1767,6 +2299,22 @@
         }
       }
     },
+    "QR code" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "QR kód"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Código QR"
+          }
+        }
+      }
+    },
     "Rate Passes" : {
       "localizations" : {
         "cs" : {
@@ -1778,7 +2326,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calificar Tarjetas"
+            "value" : "Calificar Pases"
           }
         }
       }
@@ -1842,7 +2390,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guardar tarjeta"
+            "value" : "Guardar pase"
           }
         }
       }
@@ -1852,13 +2400,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ulož si své oblíbené kartičky, vstupenky a věrnostní karty  Bez registrace, bez trackerů."
+            "value" : "Ulož si oblíbené kartičky, vstupenky a věrnostní karty. Bez registrace, bez sledování."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guarda tus tarjetas, entradas y tarjetas de fidelización favoritas. Sin registrarte y sin rastreo."
+            "value" : "Guarda tus pases, boletos y tarjetas de puntos favoritas. Sin registro y sin rastreo."
           }
         }
       }
@@ -1874,7 +2422,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escanea o escribe el código de una tarjeta, entrada o tarjeta de fidelización."
+            "value" : "Escanea o escribe el código de un pase, boleto o tarjeta de puntos."
           }
         }
       }
@@ -1890,7 +2438,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los lectores de códigos escanean los códigos más rápido con una pantalla brillante."
+            "value" : "Los lectores leen el código más rápido con la pantalla al máximo."
           }
         }
       }
@@ -1906,7 +2454,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escanear"
+            "value" : "Escaneo"
           }
         }
       }
@@ -1927,18 +2475,18 @@
         }
       }
     },
-    "Search through passes..." : {
+    "Search through passes and notes..." : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hledat v kartičkách…"
+            "value" : "Hledat v kartičkách a poznámkách…"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buscar tarjetas..."
+            "value" : "Buscar en pases y notas…"
           }
         }
       }
@@ -1964,7 +2512,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nejdříve si nastav Face ID v nastavení iPhonu."
+            "value" : "Nejdřív si v nastavení iPhonu nastav Face ID nebo kód."
           }
         },
         "es-419" : {
@@ -2002,7 +2550,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartir tarjeta"
+            "value" : "Compartir pase"
           }
         }
       }
@@ -2018,7 +2566,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartir tarjetas"
+            "value" : "Compartir pases"
           }
         }
       }
@@ -2035,6 +2583,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Compras"
+          }
+        }
+      }
+    },
+    "Short store passes, 8 digits" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Krátké kartičky obchodů, 8 číslic"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pases de tienda cortos, 8 dígitos"
           }
         }
       }
@@ -2082,7 +2646,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mostrar la más usada"
+            "value" : "Mostrar el más usado"
           }
         }
       }
@@ -2194,13 +2758,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klikni na %@ a vepiš číslo kartičky."
+            "value" : "Klepni na %@ a zadej číslo kartičky."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca %@ e ingresa el número de tu tarjeta."
+            "value" : "Toca %@ e ingresa el número de tu pase."
           }
         }
       }
@@ -2210,13 +2774,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klikni na to"
+            "value" : "Klepni na ni"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toca aquí"
+            "value" : "Tócalo"
           }
         }
       }
@@ -2226,7 +2790,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klikni pro skenování"
+            "value" : "Klepni pro skenování"
           }
         },
         "es-419" : {
@@ -2280,7 +2844,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La tarjeta que más has abierto en los últimos 7 días."
+            "value" : "El pase que más has abierto en los últimos 7 días."
           }
         }
       }
@@ -2296,7 +2860,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La tarjeta que más usas aparece en Inicio."
+            "value" : "El pase que más usas aparece en Inicio."
           }
         }
       }
@@ -2312,7 +2876,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No hay copia de seguridad ni opción para deshacer. Tus tarjetas y sus fotos desaparecerán de este celular."
+            "value" : "No hay copia de seguridad ni opción para deshacer. Tus pases y sus fotos desaparecerán de este celular."
           }
         }
       }
@@ -2333,18 +2897,34 @@
         }
       }
     },
-    "This pass and its photos will be removed from this phone. This can't be undone." : {
+    "This number can't be shown as this code type." : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tato kartička a její fotky budou odstraněny z tohoto telefonu. Toto nelze vzít zpět."
+            "value" : "Tohle číslo nejde zobrazit jako tento typ kódu."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esta tarjeta y sus fotos se eliminarán de este celular. Esta acción no se puede deshacer."
+            "value" : "Este número no se puede mostrar con este tipo de código."
+          }
+        }
+      }
+    },
+    "This pass and its photos will be removed from this phone. This can't be undone." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tato kartička a její fotky budou odstraněny z tohoto telefonu. Tento krok nejde vzít zpět."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este pase y sus fotos se eliminarán de este celular. Esta acción no se puede deshacer."
           }
         }
       }
@@ -2360,7 +2940,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Boletos de tren y algunos boletos de avión"
+            "value" : "Boletos de tren y algunos de avión"
           }
         }
       }
@@ -2377,6 +2957,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Viajes"
+          }
+        }
+      }
+    },
+    "Turn on the lock for Passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapnout zámek pro Kartičky"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activar el bloqueo de Pases"
           }
         }
       }
@@ -2429,6 +3025,22 @@
         }
       }
     },
+    "Unlock your passes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemkni své kartičky"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desbloquea tus pases"
+          }
+        }
+      }
+    },
     "Unpin" : {
       "localizations" : {
         "cs" : {
@@ -2440,7 +3052,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desfijar"
+            "value" : "Dejar de fijar"
           }
         }
       }
@@ -2466,7 +3078,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chceš appku jako je tahle pro svoji firmu?"
+            "value" : "Chceš podobnou appku pro svou firmu?"
           }
         },
         "es-419" : {
@@ -2509,6 +3121,22 @@
         }
       }
     },
+    "You already have every pass in this file." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Všechny kartičky z tohoto souboru už máš."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ya tienes todos los pases de este archivo."
+          }
+        }
+      }
+    },
     "Your Pass" : {
       "localizations" : {
         "cs" : {
@@ -2520,7 +3148,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tu tarjeta"
+            "value" : "Tu pase"
           }
         }
       }

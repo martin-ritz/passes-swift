@@ -67,6 +67,14 @@ struct AddPassView: View {
         card != nil && !numberUnlocked
     }
     
+    private var numberFits: Bool {
+        cardNumber.isEmpty || codeType.isEmpty || BarcodeView.fits(cardNumber, type: codeType)
+    }
+
+    private var canSave: Bool {
+        !storeName.isEmpty && !cardNumber.isEmpty && !codeType.isEmpty && numberFits
+    }
+    
     var card: Pass? = nil
     var startNumber: String = ""
     var startType: String = "code128"
@@ -181,6 +189,12 @@ struct AddPassView: View {
                                         .font(.appCaption)
                                         .foregroundStyle(.red)
                                 }
+                            
+                            if !numberFits {
+                                Text(BarcodeView.requirement(codeType))
+                                    .font(.appCaption)
+                                    .foregroundStyle(.red)
+                            }
                             
                         }
                         
@@ -322,8 +336,8 @@ struct AddPassView: View {
                         .frame(maxWidth: .infinity, minHeight: 56)
                         .background(Color.appBlue, in: RoundedRectangle(cornerRadius: 10))
                 }
-                .disabled(storeName.isEmpty || cardNumber.isEmpty || codeType.isEmpty)
-                .opacity(storeName.isEmpty || cardNumber.isEmpty ? 0.4 : 1)
+                .disabled(!canSave)
+                .opacity(canSave ? 1 : 0.4)
                 .padding(24)
             }
             .navigationTitle(card == nil ? "New pass" : "Edit pass")

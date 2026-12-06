@@ -115,7 +115,7 @@ struct ImportPassesView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(entry.storeName)
                         .font(.appBodyMedium)
-                    Text(exists ? "Already in your passes" : details(entry))
+                    Text(exists ? String(localized: "Already in your passes") : details(entry))
                         .font(.appFootnote)
                         .foregroundStyle(.secondary)
                         .lineLimit(1)
@@ -145,26 +145,26 @@ struct ImportPassesView: View {
     private func details(_ entry: PassesFile.Entry) -> String {
         let photos = entry.photos.count
         if photos == 0 { return entry.cardNumber }
-        return entry.cardNumber + " · " + count(photos, "photo", "photos")
+        return String(localized: "\(entry.cardNumber) · \(photos) photos")
     }
 
     private var summary: String {
         let total = file.passes.count
         let existing = total - newIndices.count
         if newIndices.isEmpty {
-            return "You already have every pass in this file."
+            return String(localized: "You already have every pass in this file.")
         }
-        if existing == 0 {
-            return count(total, "pass", "passes") + " in this file."
-        }
-        return count(total, "pass", "passes") + " in this file. "
-            + count(existing, "is", "are") + " already on this phone."
+        let inFile = String(localized: "\(total) passes in this file.")
+        if existing == 0 { return inFile }
+        return inFile + " " + String(localized: "\(existing) already on this phone.")
     }
 
     private var buttonTitle: String {
-        selected.isEmpty ? "Choose passes to add" : "Add " + count(selected.count, "pass", "passes")
+        selected.isEmpty
+            ? String(localized: "Choose passes to add")
+            : String(localized: "Add \(selected.count) passes")
     }
-
+    
     /// "1 pass", "3 passes"
     private func count(_ n: Int, _ one: String, _ many: String) -> String {
         "\(n) " + (n == 1 ? one : many)

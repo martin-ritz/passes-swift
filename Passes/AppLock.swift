@@ -60,7 +60,7 @@ final class AppLock {
         guard !isAuthenticating else { return }
         isAuthenticating = true
         Task {
-            let result = await AppLock.checkOwner(reason: "Unlock your passes")
+            let result = await AppLock.checkOwner(reason: String(localized: "Unlock your passes"))
             isAuthenticating = false
             // .unavailable: Face ID and passcode were removed from the iPhone, so don't lock anyone out
             if result != .failed {
