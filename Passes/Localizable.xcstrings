@@ -1260,7 +1260,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nejvíce používané"
+            "value" : "Nejvíce používaná"
           }
         },
         "es-419" : {
@@ -2082,7 +2082,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mostrar las más usadas"
+            "value" : "Mostrar la más usada"
           }
         }
       }
