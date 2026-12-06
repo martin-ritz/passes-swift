@@ -1,6 +1,16 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "%lld× this week" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld× tento týden"
+          }
+        }
+      }
+    },
     "🍾" : {
       "shouldTranslate" : false
     },
@@ -95,6 +105,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Přidej svoji první kartičku"
+          }
+        }
+      }
+    },
+    "Added" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přidáno"
           }
         }
       }
@@ -707,6 +727,16 @@
         }
       }
     },
+    "Let's talk" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napiš nám"
+          }
+        }
+      }
+    },
     "Light" : {
       "localizations" : {
         "cs" : {
@@ -757,16 +787,6 @@
         }
       }
     },
-    "madebysur.com" : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "madebysur.com"
-          }
-        }
-      }
-    },
     "Most store passes, 13 digits" : {
       "localizations" : {
         "cs" : {
@@ -782,7 +802,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nejvíce popužívané"
+            "value" : "Nejvíce používané"
           }
         }
       }
@@ -833,6 +853,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nejnovější první"
+          }
+        }
+      }
+    },
+    "No" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne"
           }
         }
       }
@@ -903,6 +933,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Otevři nějakou kartičku a uvidíš ji tady"
+          }
+        }
+      }
+    },
+    "Opened" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřeno"
           }
         }
       }
@@ -1518,12 +1558,32 @@
         }
       }
     },
+    "Want an app like this for your business?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chceš appku jako je tahle pro svoji firmu?"
+          }
+        }
+      }
+    },
     "Work & money" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Práce a peníze"
+          }
+        }
+      }
+    },
+    "Yes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ano"
           }
         }
       }

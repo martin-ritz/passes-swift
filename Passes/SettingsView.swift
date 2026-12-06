@@ -225,11 +225,15 @@ struct SettingsView: View {
                         Text("No account. No tracking. Your passes stay on your phone.")
                             .font(.appSubheadline)
                             .foregroundStyle(colorScheme == .dark ? Lab.muted : .primary)
+                        
+                        Text("Want an app like this for your business?")
+                            .font(.appFootnote)
+                            .foregroundStyle(colorScheme == .dark ? Lab.muted : .secondary)
 
                         HStack(spacing: 8) {
-                            Link(destination: URL(string: "https://madebysur.com")!) {
+                            Link(destination: URL(string: "https://madebysur.com/contact")!) {
                                 HStack(spacing: 6) {
-                                    Text("madebysur.com")
+                                    Text("Let's talk")
                                     Image(systemName: "arrow.up.right")
                                 }
                                 .font(.appSubheadlineBold)
@@ -336,6 +340,7 @@ struct SettingsView: View {
             Text(subtitle)
                 .font(.appFootnote)
                 .foregroundStyle(.secondary)
+                .tint(.secondary)
         }
         .multilineTextAlignment(.leading)
     }
