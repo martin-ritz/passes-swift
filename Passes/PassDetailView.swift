@@ -10,7 +10,8 @@ import SwiftUI
 struct PassDetailView: View {
     let card: Pass
     @State private var copied = false
-    @State private var previousBrightness: CGFloat = 0.5
+    @State private var brightnessID = UUID()
+    @AppStorage("fullBrightness") private var fullBrightness = true
     @Environment(\.scenePhase) private var scenePhase
     
     var body: some View {
@@ -47,28 +48,24 @@ struct PassDetailView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.hidden, for: .tabBar)
         .onAppear {
-            previousBrightness = screen?.brightness ?? 0.5
-            screen?.brightness = 1
+            if fullBrightness {
+                ScreenBrightness.boost(for: brightnessID)
+            }
             card.openDates.append(Date())
             card.openDates.removeAll { $0 < Date().addingTimeInterval(-14 * 24 * 60 * 60) }
         }
         .onDisappear {
-            screen?.brightness = previousBrightness
+            ScreenBrightness.finish(for: brightnessID)
         }
         .onChange(of: scenePhase) { oldPhase, newPhase in
             if newPhase == .active {
-                previousBrightness = screen?.brightness ?? previousBrightness
-                screen?.brightness = 1
+                if fullBrightness {
+                    ScreenBrightness.boost(for: brightnessID)
+                }
             } else {
-                screen?.brightness = previousBrightness
+                ScreenBrightness.restore()
             }
         }
-    }
-    private var screen: UIScreen? {
-        UIApplication.shared.connectedScenes
-            .compactMap { $0 as? UIWindowScene }
-            .first?
-            .screen
     }
 }
 
