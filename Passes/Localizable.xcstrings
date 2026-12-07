@@ -402,13 +402,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přidat kartičku"
+            "value" : "Přidej kartičku"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Agregar pase"
+            "value" : "Agrega un pase"
           }
         }
       }
@@ -1792,7 +1792,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aby ta 11. káva byla zdarma"
+            "value" : "Aby ta 10. káva byla zdarma"
           }
         },
         "es-419" : {

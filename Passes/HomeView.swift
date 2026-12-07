@@ -12,6 +12,7 @@ struct HomeView: View {
     @State private var showingAddCard = false
     @Namespace private var zoom
     @Query(sort: \Pass.createdAt) private var cards: [Pass]
+    @AppStorage("showMostUsed") private var showMostUsed = true
     private func topCard(since date: Date) -> Pass? {
         let best = cards.max { $0.opens(since: date) < $1.opens(since: date)}
         if let best, best.opens(since: date) > 0 {
@@ -53,18 +54,20 @@ struct HomeView: View {
                 } else {
                     List {
                         Group {
-                            if let card = mostUsed {
-                                NavigationLink {
-                                    PassDetailView(card: card)
-                                        .navigationTransition(.zoom(sourceID: "mostUsed", in: zoom))
-                                } label: {
-                                    MostUsedTile(card: card, onInfo: { detailsCard = card })
-                                        .matchedTransitionSource(id: "mostUsed", in: zoom)
+                            if showMostUsed {
+                                if let card = mostUsed {
+                                    NavigationLink {
+                                        PassDetailView(card: card)
+                                            .navigationTransition(.zoom(sourceID: "mostUsed", in: zoom))
+                                    } label: {
+                                        MostUsedTile(card: card, onInfo: { detailsCard = card })
+                                            .matchedTransitionSource(id: "mostUsed", in: zoom)
+                                    }
+                                    .navigationLinkIndicatorVisibility(.hidden)
+                                    .buttonStyle(.plain)
+                                } else {
+                                    MostUsedPlaceholder()
                                 }
-                                .navigationLinkIndicatorVisibility(.hidden)
-                                .buttonStyle(.plain)
-                            } else {
-                                MostUsedPlaceholder()
                             }
 
                             HStack {
@@ -72,7 +75,7 @@ struct HomeView: View {
                                 Text(pinnedCards.isEmpty ? "Pinned passes will appear here" : "Pinned")
                             }
                             .foregroundStyle(.secondary)
-                            .padding(.top, 36)
+                            .padding(.top, showMostUsed ? 36 : 0)
                             
                             ForEach(pinnedCards) { card in
                                 PassView(card: card,
