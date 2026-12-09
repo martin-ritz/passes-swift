@@ -32,7 +32,7 @@ Your passes live only in the app's storage on your iPhone, and in files you choo
 
 ## App Store
 
-Coming soon.
+https://apps.apple.com/cz/app/passes-loyalty-cards-tickets/id6843033337
 
 ## Licence
 
